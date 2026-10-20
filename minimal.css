@@ -1087,6 +1087,347 @@ blockquote {
   }
 }
 
+/* Palette experiment disabled.
+html[data-theme="light"] {
+  --bg: #c5b3a1;
+  --bg-elevated: #fff8ee;
+  --ink: #0b0b0b;
+  --muted: #554b43;
+  --line: #8f7d6d;
+  --brand: #d91582;
+  --brand-strong: #9e0f60;
+  --accent: #ef2dab;
+  --amber: #a6ce00;
+  --spice-citron: #d4ff3f;
+  --spice-coral: #ef2dab;
+  --spice-blue: #c9b7a5;
+  --spice-cream: #fff4e7;
+  --spice-yellow: #d4ff3f;
+  --spice-mint: #e5f5a8;
+  --spice-teal: #272323;
+  --spice-ink: #0b0b0b;
+}
+
+html[data-theme="light"] body,
+html[data-theme="light"] .site-footer {
+  background: #c5b3a1;
+}
+
+html[data-theme="light"] .site-header,
+html[data-theme="light"] .nav-links,
+html[data-theme="light"] .nav-more-menu {
+  color: #0b0b0b;
+  background: #fff8ee;
+}
+
+html[data-theme="light"] .quote-strip {
+  color: #f8f3ea;
+  border-color: #0b0b0b;
+  background: #0b0b0b;
+}
+
+html[data-theme="light"] .quote-card p,
+html[data-theme="light"] .quote-card p::before,
+html[data-theme="light"] .quote-button {
+  color: #ef2dab;
+}
+
+html[data-theme="light"] .quote-button {
+  border-color: #ef2dab;
+}
+
+html[data-theme="light"] .hero {
+  background: #c5b3a1 !important;
+}
+
+html[data-theme="light"] .hero h1 {
+  color: #0b0b0b;
+}
+
+html[data-theme="light"] .profile-card {
+  border-color: #0b0b0b;
+  background: #fff8ee;
+  box-shadow: 18px 18px 0 #ef2dab;
+}
+
+html[data-theme="light"] .about-section,
+html[data-theme="light"] .coursework-section,
+html[data-theme="light"] .gallery-preview-section,
+html[data-theme="light"] .current-work-section {
+  background: #fff8ee !important;
+}
+
+html[data-theme="light"] .interests-section,
+html[data-theme="light"] .research-detail-hero,
+html[data-theme="light"] .teaching-section,
+html[data-theme="light"] .concepts-section {
+  color: #0b0b0b;
+  background: #d4ff3f !important;
+}
+
+html[data-theme="light"] .publications-section,
+html[data-theme="light"] .collaborators-section {
+  color: #0b0b0b;
+  background: #ef2dab !important;
+}
+
+html[data-theme="light"] .publications-section .publication,
+html[data-theme="light"] .collaborator-card,
+html[data-theme="light"] .group-card {
+  border-color: rgba(11, 11, 11, 0.35);
+  background: #fff5f9 !important;
+}
+
+html[data-theme="light"] .publications-section .publication:hover,
+html[data-theme="light"] .collaborator-card:hover,
+html[data-theme="light"] .group-card:hover {
+  background: #ffffff !important;
+}
+
+html[data-theme="light"] .skills-section,
+html[data-theme="light"] .contact-section {
+  color: #f8f3ea;
+  background: #0b0b0b !important;
+}
+
+html[data-theme="light"] .skills-section .section-heading h2 {
+  color: #ef2dab;
+}
+
+html[data-theme="light"] .skills-section .section-heading .section-kicker,
+html[data-theme="light"] .contact-section .button.secondary {
+  color: #0b0b0b;
+  background: #d4ff3f;
+  border-color: #d4ff3f;
+}
+
+html[data-theme="light"] .timeline-item {
+  border-color: #0b0b0b;
+  border-left-color: #ef2dab;
+  background: #fff8ee;
+}
+
+html[data-theme="light"] .gallery-section {
+  background: #c5b3a1 !important;
+}
+
+html[data-theme="light"] .shared-papers-dialog {
+  color: #0b0b0b;
+  border-color: #0b0b0b;
+  background: #d4ff3f;
+  box-shadow: 18px 18px 0 #ef2dab;
+}
+
+html[data-theme="light"] .shared-papers-dialog h2,
+html[data-theme="light"] .shared-papers-dialog h3,
+html[data-theme="light"] .shared-papers-dialog a,
+html[data-theme="light"] .shared-papers-dialog .dialog-close {
+  color: #0b0b0b;
+}
+
+html[data-theme="light"] .shared-papers-dialog article p {
+  color: #39430f;
+}
+
+html[data-theme="dark"] {
+  --bg: #0b0b0b;
+  --bg-elevated: #151315;
+  --ink: #f7f2e9;
+  --muted: #bbb3ab;
+  --line: #494349;
+  --brand: #ef2dab;
+  --brand-strong: #ff75c6;
+  --accent: #d4ff3f;
+  --amber: #d4ff3f;
+  --spice-citron: #d4ff3f;
+  --spice-coral: #ef2dab;
+  --spice-blue: #171417;
+  --spice-cream: #171417;
+  --spice-yellow: #d4ff3f;
+  --spice-mint: #171417;
+  --spice-teal: #ef2dab;
+  --spice-ink: #0b0b0b;
+}
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .site-footer,
+html[data-theme="dark"] .site-header,
+html[data-theme="dark"] .nav-links,
+html[data-theme="dark"] .nav-more-menu {
+  background: #0b0b0b;
+}
+
+html[data-theme="dark"] .quote-strip {
+  color: #0b0b0b;
+  border-color: #d4ff3f;
+  background: #d4ff3f;
+}
+
+html[data-theme="dark"] .quote-card p,
+html[data-theme="dark"] .quote-card p::before,
+html[data-theme="dark"] .quote-button {
+  color: #0b0b0b;
+}
+
+html[data-theme="dark"] .quote-button {
+  border-color: #0b0b0b;
+}
+
+html[data-theme="dark"] .hero {
+  background: #0b0b0b !important;
+}
+
+html[data-theme="dark"] .hero h1 {
+  color: #ef2dab;
+}
+
+html[data-theme="dark"] .hero .eyebrow,
+html[data-theme="dark"] .hero .keyword-row span::before {
+  color: #d4ff3f;
+}
+
+html[data-theme="dark"] .hero .button.primary {
+  color: #0b0b0b;
+  border-color: #d4ff3f;
+  background: #d4ff3f;
+}
+
+html[data-theme="dark"] .hero .button.secondary {
+  color: #f7f2e9;
+  border-color: #ef2dab;
+  background: transparent;
+}
+
+html[data-theme="dark"] .profile-card {
+  border-color: #ef2dab;
+  background: #151315;
+  box-shadow: 18px 18px 0 #d4ff3f;
+}
+
+html[data-theme="dark"] .about-section,
+html[data-theme="dark"] .coursework-section,
+html[data-theme="dark"] .gallery-preview-section,
+html[data-theme="dark"] .gallery-section,
+html[data-theme="dark"] .current-work-section,
+html[data-theme="dark"] .decision-section {
+  background: #111011 !important;
+}
+
+html[data-theme="dark"] .interests-section,
+html[data-theme="dark"] .research-detail-hero,
+html[data-theme="dark"] .teaching-section,
+html[data-theme="dark"] .concepts-section {
+  color: #0b0b0b;
+  background: #d4ff3f !important;
+}
+
+html[data-theme="dark"] .interests-section h2,
+html[data-theme="dark"] .interests-section h3,
+html[data-theme="dark"] .interests-section p,
+html[data-theme="dark"] .research-detail-hero h1,
+html[data-theme="dark"] .research-detail-hero p,
+html[data-theme="dark"] .teaching-section h2,
+html[data-theme="dark"] .teaching-section h3,
+html[data-theme="dark"] .concepts-section h2,
+html[data-theme="dark"] .concepts-section h3 {
+  color: #0b0b0b;
+}
+
+html[data-theme="dark"] .interests-section .interest-card,
+html[data-theme="dark"] .interests-section .visual-card,
+html[data-theme="dark"] .research-detail-card,
+html[data-theme="dark"] .early-work-card,
+html[data-theme="dark"] .timeline-item {
+  color: #0b0b0b;
+  border-color: rgba(11, 11, 11, 0.45);
+  background: #efffba !important;
+}
+
+html[data-theme="dark"] .interests-section .interest-card:hover,
+html[data-theme="dark"] .interests-section .visual-card:hover,
+html[data-theme="dark"] .research-detail-card:hover,
+html[data-theme="dark"] .early-work-card:hover {
+  color: #0b0b0b;
+  border-color: #0b0b0b;
+  background: #ffffff !important;
+}
+
+html[data-theme="dark"] .interests-section .visual-card svg,
+html[data-theme="dark"] .research-compass {
+  color: #0b0b0b;
+}
+
+html[data-theme="dark"] .publications-section,
+html[data-theme="dark"] .collaborators-section {
+  background: #ef2dab !important;
+}
+
+html[data-theme="dark"] .publications-section h2,
+html[data-theme="dark"] .collaborators-section h2,
+html[data-theme="dark"] .collaborators-section h3 {
+  color: #0b0b0b;
+}
+
+html[data-theme="dark"] .publications-section .publication,
+html[data-theme="dark"] .collaborator-card,
+html[data-theme="dark"] .group-card {
+  color: #f7f2e9;
+  border-color: #ef2dab;
+  background: #0b0b0b !important;
+}
+
+html[data-theme="dark"] .publications-section .publication:hover,
+html[data-theme="dark"] .collaborator-card:hover,
+html[data-theme="dark"] .group-card:hover {
+  color: #f7f2e9;
+  border-color: #d4ff3f;
+  background: #201a20 !important;
+}
+
+html[data-theme="dark"] .publications-section .publication h3,
+html[data-theme="dark"] .publications-section .publication p,
+html[data-theme="dark"] .collaborator-card h4,
+html[data-theme="dark"] .collaborator-card p,
+html[data-theme="dark"] .collaborator-card span,
+html[data-theme="dark"] .collaborator-links a,
+html[data-theme="dark"] .collaborator-links button,
+html[data-theme="dark"] .group-card h4,
+html[data-theme="dark"] .group-card p,
+html[data-theme="dark"] .group-card span {
+  color: inherit;
+}
+
+html[data-theme="dark"] .skills-section,
+html[data-theme="dark"] .contact-section {
+  background: #0b0b0b !important;
+}
+
+html[data-theme="dark"] .skills-section .section-heading h2,
+html[data-theme="dark"] .contact-section .section-kicker {
+  color: #ef2dab;
+}
+
+html[data-theme="dark"] .skills-section .section-heading .section-kicker,
+html[data-theme="dark"] .contact-section .button.secondary {
+  color: #0b0b0b;
+  border-color: #d4ff3f;
+  background: #d4ff3f;
+}
+
+html[data-theme="dark"] .shared-papers-dialog {
+  color: #f7f2e9;
+  border-color: #ef2dab;
+  background: #0b0b0b;
+  box-shadow: 18px 18px 0 #d4ff3f;
+}
+
+html[data-theme="dark"] .shared-papers-dialog .section-kicker {
+  color: #0b0b0b;
+  background: #ef2dab;
+}
+
+*/
+
 /* Keep the rotating quote prominent and visually centered. */
 .quote-card {
   position: relative;
