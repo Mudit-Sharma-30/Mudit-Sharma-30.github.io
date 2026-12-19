@@ -2184,6 +2184,11 @@ blockquote {
   border-radius: 2px;
 }
 
+/* Keep filtered photos hidden even when the masonry layout sets display. */
+.gallery-page-grid .gallery-item.is-hidden {
+  display: none;
+}
+
 .gallery-page-grid .gallery-item:first-child {
   grid-row: auto;
 }

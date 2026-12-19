@@ -71,7 +71,9 @@
       PAGE: Gallery
       Purpose: Keep visual/personal material on its own page so the homepage remains focused.
       Update: Replace placeholder tiles with real photos and descriptive alt text.
-      Add entries: Copy one .gallery-item and set data-gallery to conferences, research, travel, personal, or lab.
+      Add entries: Copy one .gallery-item. Use space-separated categories in
+      data-gallery (neurips, hobbies, mates, photography, lab, research).
+      A photo can belong to several categories without duplicating the file.
     -->
     <section class="gallery-hero" id="top" aria-label="Gallery introduction">
       <div class="gallery-hero-bg" aria-hidden="true"></div>
@@ -92,30 +94,43 @@
       <div class="shell">
         <div class="section-heading reveal">
           <p class="section-kicker">Categories</p>
-          <h2>Browse by context.</h2>
-          <p>Research, travel, lab events, and personal interests.</p>
+          <h2>Moments and memories.</h2>
+          <p>From NeurIPS in Sydney to basketball courts, friends, and photography.</p>
         </div>
 
         <div class="filter-bar reveal" role="group" aria-label="Gallery filters">
-          <button class="filter-button active" type="button" data-gallery-filter="all">All</button>
+          <button class="filter-button active" type="button" data-gallery-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-gallery-filter="neurips">NeurIPS Sydney 2026</button>
+          <button class="filter-button" type="button" data-gallery-filter="hobbies">Hobbies</button>
+          <button class="filter-button" type="button" data-gallery-filter="mates">Mates</button>
+          <button class="filter-button" type="button" data-gallery-filter="photography">Photography</button>
           <button class="filter-button" type="button" data-gallery-filter="research">Research Activities</button>
-          <button class="filter-button" type="button" data-gallery-filter="personal">Personal Interests</button>
           <button class="filter-button" type="button" data-gallery-filter="lab">Lab Events</button>
         </div>
 
         <div class="gallery-grid gallery-page-grid">
+          <figure class="gallery-item reveal" data-gallery="neurips"><img src="assets/conferences/neurips-sydney/IMG_0191.JPG" alt="NeurIPS 2026 welcome display in Sydney" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_3438.JPG" alt="Sydney Harbour Bridge across the water" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_0007.JPG" alt="Sydney coastal promenade at dusk" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_0019.JPG" alt="Ocean waves beneath a twilight sky" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_3015.JPG" alt="Christmas decorations in Sydney" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_3500.JPG" alt="Sydney Harbour Bridge illuminated at night" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_3530.JPG" alt="Historic building illuminated in festive colors" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_4246.JPG" alt="Boats against the Sydney skyline at sunset" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_4258.JPG" alt="Sydney Opera House and city lights at night" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_4482.JPG" alt="Rocky cliffs and greenery during the Sydney trip" loading="lazy"></figure>
           <figure class="gallery-item reveal" data-gallery="research">
             <img src="assets/research/research-workspace.png" alt="Research workspace with papers and a laptop" loading="lazy">
           </figure>
-          <figure class="gallery-item reveal" data-gallery="lab"><img src="assets/lab/IMG-20240920-WA0056.jpg" alt="GTML Lab event at IIT Ropar" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="lab"><img src="assets/lab/IMG-20250308-WA0015.jpg" alt="Research group gathering at IIT Ropar" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="lab"><img src="assets/lab/IMG-20250411-WA0018.jpg" alt="Lab activity with colleagues" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="lab"><img src="assets/lab/IMG-20250411-WA0088.jpg" alt="IIT Ropar lab event" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="lab"><img src="assets/lab/IMG-20260206-WA0023.jpg" alt="Recent GTML Lab gathering" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="personal"><img src="assets/Photography/PXL_20241218_173350452.jpg" alt="Creative photography by Mudit Sharma" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="personal"><img src="assets/sports/20251219_161358.jpg" alt="Basketball team at Mahabalipuram" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="personal"><img src="assets/sports/IMG_2164.JPG" alt="Playing sports with teammates" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="personal"><img src="assets/sports/IMG_2180~2.jpg" alt="Team sports event" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/lab/IMG-20240920-WA0056.jpg" alt="GTML Lab event at IIT Ropar" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/lab/IMG-20250308-WA0015.jpg" alt="Research group gathering at IIT Ropar" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/lab/IMG-20250411-WA0018.jpg" alt="Lab activity with colleagues" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/lab/IMG-20250411-WA0088.jpg" alt="IIT Ropar lab event" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/lab/IMG-20260206-WA0023.jpg" alt="Recent GTML Lab gathering" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="photography"><img src="assets/Photography/PXL_20241218_173350452.jpg" alt="Sunset over campus buildings" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="mates"><img src="assets/sports/20251219_161358.jpg" alt="Friends at Mahabalipuram" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="hobbies"><img src="assets/sports/IMG_2164.JPG" alt="Playing basketball outdoors" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="hobbies mates"><img src="assets/sports/IMG_2180~2.jpg" alt="Basketball with teammates" loading="lazy"></figure>
         </div>
       </div>
     </section>

@@ -350,14 +350,18 @@ const galleryButtons = document.querySelectorAll("[data-gallery-filter]");
 const galleryItems = document.querySelectorAll("[data-gallery]");
 
 galleryButtons.forEach((button) => {
+  button.setAttribute("aria-pressed", String(button.classList.contains("active")));
   button.addEventListener("click", () => {
     const filter = button.dataset.galleryFilter || "all";
 
-    galleryButtons.forEach((item) => item.classList.remove("active"));
+    galleryButtons.forEach((item) => {
+      item.classList.remove("active");
+      item.setAttribute("aria-pressed", String(item === button));
+    });
     button.classList.add("active");
 
     galleryItems.forEach((item) => {
-      const shouldShow = filter === "all" || item.dataset.gallery === filter;
+      const shouldShow = filter === "all" || item.dataset.gallery.split(/\s+/).includes(filter);
       item.classList.toggle("is-hidden", !shouldShow);
     });
   });
