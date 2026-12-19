@@ -1,0 +1,1132 @@
+/* Shared academic editorial layout with theme-specific color tokens. */
+html:is([data-theme="light"], [data-theme="dark"]) {
+  --bg: #f5f7f7;
+  --bg-elevated: #ffffff;
+  --bg-soft: #edf3f3;
+  --ink: #172b2d;
+  --text: #293d40;
+  --muted: #526568;
+  --line: #d4dfe0;
+  --line-strong: #a5b9bb;
+  --brand: #23636a;
+  --brand-strong: #174d54;
+  --brand-soft: #e6f0f0;
+  --accent: #95613e;
+  --amber: #a67436;
+  --blue: #446f9a;
+  --olive: #627b54;
+  --section: 4.25rem;
+  --radius: 6px;
+  --heading-font: Georgia, "Times New Roman", serif;
+  --surface-tint: #f1f5f5;
+  --link-color: #175861;
+  --shadow: 0 12px 36px rgba(24, 49, 52, 0.08);
+  --on-brand: #ffffff;
+  --brand-hover: #123b40;
+  --accepted-ink: #24584a;
+  --accepted-bg: #e4efe9;
+  --review-ink: #80521f;
+  --review-bg: #f6ecdb;
+  --working-ink: #385675;
+  --working-bg: #e6edf4;
+}
+
+html[data-theme="dark"] {
+  --bg: #171c1e;
+  --bg-elevated: #1d2426;
+  --bg-soft: #293235;
+  --surface-tint: #171d1f;
+  --ink: #e9efef;
+  --text: #d5dedf;
+  --muted: #b0c0c2;
+  --line: #39474a;
+  --line-strong: #65797c;
+  --brand: #80b7b9;
+  --brand-strong: #a2cacc;
+  --brand-soft: #304346;
+  --brand-hover: #bbd9da;
+  --on-brand: #172729;
+  --link-color: #a2cacc;
+  --accent: #b49b86;
+  --amber: #b7a17e;
+  --blue: #8ba8c0;
+  --olive: #9bab91;
+  --accepted-ink: #b9d8c9;
+  --accepted-bg: #30453e;
+  --review-ink: #e2c8a4;
+  --review-bg: #453c30;
+  --working-ink: #c1d3e6;
+  --working-bg: #303e4d;
+  --shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) body {
+  background: var(--bg-elevated);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(h1, h2, h3, h4) {
+  overflow-wrap: break-word;
+  line-height: 1.2;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(h1, .section-heading h2, .about-copy h2, .contact-copy h2, .gallery-preview-copy h2, .shared-papers-dialog h2) {
+  font-family: var(--heading-font);
+  font-weight: 500;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(.section-heading h2, .about-copy h2, .contact-copy h2, .gallery-preview-copy h2) {
+  font-size: 2.45rem;
+  line-height: 1.16;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .section-heading {
+  max-width: 850px;
+  display: block;
+  margin-bottom: 2rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .section-heading > p:not(.section-kicker) {
+  margin: 0.8rem 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(.section-kicker, .eyebrow, .profile-label, .mini-label) {
+  color: var(--brand-strong);
+  font-family: "DM Sans", "Segoe UI", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(.section-heading .section-kicker, .skills-section .section-heading .section-kicker, .contact-section .section-kicker, .shared-papers-dialog .section-kicker) {
+  width: fit-content;
+  padding: 0;
+  margin: 0 0 0.65rem;
+  color: var(--brand-strong);
+  background: transparent;
+}
+
+/* Navigation and first impression. */
+html:is([data-theme="light"], [data-theme="dark"]) .site-header {
+  background: var(--bg-elevated);
+  border-color: var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .nav {
+  min-height: 70px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .nav-links a,
+html:is([data-theme="light"], [data-theme="dark"]) .nav-more summary {
+  color: var(--muted);
+  font-family: "DM Sans", "Segoe UI", Arial, sans-serif;
+  padding: 0.55rem 0.55rem;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .nav-links a:is(:hover, :focus-visible, .active),
+html:is([data-theme="light"], [data-theme="dark"]) .nav-more summary:is(:hover, :focus-visible) {
+  color: var(--brand-strong);
+  background: var(--brand-soft) !important;
+  box-shadow: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .nav-more-menu {
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .quote-strip {
+  padding: 0;
+  background: var(--surface-tint);
+  border-bottom-color: var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .quote-card {
+  min-height: 60px;
+  padding-block: 0.65rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .quote-card p {
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .quote-card p::before {
+  color: var(--brand-strong);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .quote-button {
+  color: var(--brand-strong);
+  border-color: var(--line-strong);
+  padding: 0.2rem 0.45rem;
+  font-size: 0.82rem;
+  min-height: 34px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .quote-button:is(:hover, :focus-visible) {
+  background: var(--brand-soft);
+  border-color: var(--brand);
+  transform: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero {
+  padding: 3.5rem 0 3.5rem;
+  background: var(--bg-elevated) !important;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 310px);
+  gap: 4rem;
+  align-items: start;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero .eyebrow {
+  color: var(--brand-strong);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero h1 {
+  font-size: 4.25rem;
+  line-height: 1.08;
+  margin: 0.7rem 0 1rem;
+  color: var(--ink);
+  text-wrap: initial;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero .role-line {
+  font-size: 1.18rem;
+  color: var(--ink);
+  font-weight: 500;
+  margin: 0.5rem 0 0;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero .role-line span {
+  display: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero .typing-line {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero .typing-line span {
+  color: var(--brand-strong);
+  font-weight: 650;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero-summary,
+html:is([data-theme="light"], [data-theme="dark"]) .hero .hero-summary {
+  color: var(--muted);
+  font-size: 1.08rem;
+  max-width: 39rem;
+  line-height: 1.65;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero .keyword-row {
+  gap: 0.45rem 1rem;
+  margin-top: 1.25rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero .keyword-row span {
+  color: var(--muted);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero-actions {
+  margin-top: 1.5rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .button,
+html:is([data-theme="light"], [data-theme="dark"]) .filter-button {
+  min-height: 43px;
+  border-radius: 5px;
+  font-family: "DM Sans", "Segoe UI", Arial, sans-serif;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .button.primary,
+html:is([data-theme="light"], [data-theme="dark"]) .hero .button.primary {
+  color: var(--on-brand);
+  border-color: var(--brand-strong);
+  background: var(--brand-strong);
+  box-shadow: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .button.primary:is(:hover, :focus-visible),
+html:is([data-theme="light"], [data-theme="dark"]) .hero .button.primary:is(:hover, :focus-visible) {
+  background: var(--brand-hover);
+  border-color: var(--brand-hover);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .button.secondary,
+html:is([data-theme="light"], [data-theme="dark"]) .hero .button.secondary,
+html:is([data-theme="light"], [data-theme="dark"]) .contact-section .button.secondary {
+  color: var(--brand-strong);
+  border-color: var(--line-strong);
+  background: var(--bg-elevated);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .button.secondary:is(:hover, :focus-visible),
+html:is([data-theme="light"], [data-theme="dark"]) .hero .button.secondary:is(:hover, :focus-visible),
+html:is([data-theme="light"], [data-theme="dark"]) .contact-section .button.secondary:is(:hover, :focus-visible) {
+  background: var(--brand-soft);
+  border-color: var(--brand);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero .hero-actions a[href="mab-game.html"] {
+  border-color: transparent;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .hero .hero-social a,
+html:is([data-theme="light"], [data-theme="dark"]) :is(.hero-links a, .collaborator-links a, .collaborator-links button, .group-card > span, .paper-title-link, .site-footer a, .cv-main a) {
+  color: var(--link-color);
+  text-decoration-color: var(--line-strong);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .profile-card {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  justify-self: center;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .portrait-frame {
+  aspect-ratio: 1 / 1;
+  border-radius: 6px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .profile-card-body {
+  margin-top: 0.85rem;
+  padding: 0.8rem 0 0;
+  border-color: var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .profile-card .profile-label {
+  color: var(--brand-strong);
+  margin-bottom: 0.45rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .profile-card h2 {
+  font-size: 1.23rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .profile-facts {
+  margin-top: 0.75rem;
+  gap: 0;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .profile-card .profile-facts div {
+  grid-template-columns: minmax(90px, 0.42fr) minmax(0, 0.58fr);
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-color: var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .profile-facts dt {
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .profile-facts dd {
+  color: var(--ink);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+/* Consistent light surfaces, with accent colors used for meaningful details. */
+html:is([data-theme="light"], [data-theme="dark"]) :is(.about-section, .publications-section, .skills-section, .collaborators-section, .gallery-section, .current-work-section, .decision-section, .mab-game-section) {
+  background: var(--surface-tint) !important;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(.interests-section, .coursework-section, .teaching-section, .gallery-preview-section, .concepts-section, .contact-section, .research-detail-hero) {
+  background: var(--bg-elevated) !important;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .about-layout {
+  grid-template-columns: minmax(200px, 270px) minmax(0, 1fr);
+  gap: 3.5rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .about-media {
+  max-width: 300px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .about-media .about-photo-light-real {
+  transform: scale(1.45);
+  transform-origin: 50% 67%;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .about-media::after,
+html:is([data-theme="light"], [data-theme="dark"]) .visual-card::after,
+html:is([data-theme="light"], [data-theme="dark"]) .toolkit-console::before,
+html:is([data-theme="light"], [data-theme="dark"]) .toolkit-console::after,
+html:is([data-theme="light"], [data-theme="dark"]) .toolkit-module::before,
+html:is([data-theme="light"], [data-theme="dark"]) .toolkit-module::after,
+html:is([data-theme="light"], [data-theme="dark"]) .module-head > span,
+html:is([data-theme="light"], [data-theme="dark"]) .skill-meter,
+html:is([data-theme="light"], [data-theme="dark"]) .toolkit-status .signal-dot,
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-preview-stack > span,
+html:is([data-theme="light"], [data-theme="dark"]) .research-detail-page .research-detail-card > .status-pill {
+  display: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) blockquote {
+  font-family: var(--heading-font);
+  color: var(--text);
+  font-size: 1.23rem;
+  line-height: 1.6;
+  padding: 0.7rem 0 0.7rem 1.15rem;
+  border: 0;
+  border-left: 3px solid var(--brand);
+  margin: 1.2rem 0 0;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(.interest-visual-grid, .early-work-grid, .research-detail-grid, .collaborator-grid, .group-grid) {
+  gap: 1rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .interests-section :is(.interest-card, .visual-card),
+html:is([data-theme="light"], [data-theme="dark"]) :is(.early-work-card, .research-detail-card, .archive-item, .collaborator-card, .group-card) {
+  min-width: 0;
+  padding: 1.25rem;
+  background: var(--bg-elevated) !important;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: none !important;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .interests-section .visual-card:nth-child(n) {
+  border-top: 1px solid var(--line);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .interests-section .visual-card:is(:hover, :focus-within),
+html:is([data-theme="light"], [data-theme="dark"]) :is(.collaborator-card, .group-card, .early-work-card, .research-detail-card):is(:hover, :focus-within) {
+  background: var(--bg-soft) !important;
+  border-color: var(--line-strong);
+  transform: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .mini-label {
+  display: inline-block;
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  line-height: 1.45;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .visual-card h3 {
+  margin-top: 0.45rem;
+  font-size: 1.12rem;
+  line-height: 1.35;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .visual-card p {
+  font-size: 0.94rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .visual-card svg {
+  opacity: 1;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .network-node circle {
+  filter: none;
+  r: 36px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .network-node.central-node circle {
+  r: 40px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .network-node:last-child circle {
+  r: 30px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .network-node text {
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .interests-section .network-visual:nth-child(n) {
+  grid-template-columns: minmax(0, 0.35fr) minmax(0, 0.65fr);
+  gap: 2rem;
+  min-height: 0;
+  background: var(--surface-tint) !important;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .interests-section .network-visual .network-svg {
+  min-height: 0;
+  max-height: 390px;
+}
+
+/* Publication list and academic record. */
+html:is([data-theme="light"], [data-theme="dark"]) .filter-bar {
+  justify-content: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.9rem;
+  border-color: var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .filter-group {
+  gap: 0.5rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .filter-button {
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-elevated);
+  color: var(--text);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .filter-button:is(:hover, :focus-visible) {
+  color: var(--brand-strong);
+  border-color: var(--brand);
+  background: var(--brand-soft) !important;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .filter-button.active {
+  color: var(--on-brand);
+  background: var(--brand-strong) !important;
+  border-color: var(--brand-strong);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .publications-section .publication {
+  padding: 1.5rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent !important;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 1rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .publications-section .publication:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .publications-section .publication:hover {
+  background: transparent !important;
+  border-color: var(--line-strong);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .pub-body h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0.5rem 0 0.45rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .pub-index {
+  color: var(--muted);
+  padding-top: 0.25rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .status-pill,
+html:is([data-theme="light"], [data-theme="dark"]) .publications-section .status-pill,
+html:is([data-theme="light"], [data-theme="dark"]) .shared-papers-dialog .status-pill {
+  color: var(--accepted-ink);
+  background: var(--accepted-bg);
+  border-radius: 4px;
+  padding: 0.24rem 0.55rem;
+  font-weight: 600;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .publications-section .publication[data-status="review"] .status-pill,
+html:is([data-theme="light"], [data-theme="dark"]) .shared-papers-dialog .status-pill.review {
+  color: var(--review-ink);
+  background: var(--review-bg);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .publications-section .publication[data-status="working"] .status-pill {
+  color: var(--working-ink);
+  background: var(--working-bg);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .paper-title-link {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .paper-title-link:is(:hover, :focus-visible) {
+  color: var(--brand-strong);
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 2px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .course-grid {
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .course-column:nth-child(n) {
+  padding: 1.25rem 1.5rem;
+  border-top: 0;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .course-list li {
+  padding: 0.65rem 0;
+  border-left: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .course-list li:last-child {
+  border-bottom: 0;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .skills-section,
+html:is([data-theme="light"], [data-theme="dark"]) .skills-section :is(.section-heading h2, .section-heading > p:not(.section-kicker), .toolkit-status, .toolkit-module h3, .module-head span, .skill-badge, .toolkit-footer) {
+  color: var(--ink);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .skills-section .section-heading h2 {
+  font-size: 2.45rem;
+  max-width: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .skills-section .toolkit-status {
+  padding: 0.8rem 1rem;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--brand);
+  border-radius: 4px;
+  box-shadow: none;
+  background: var(--bg-elevated);
+  font-weight: 500;
+  color: var(--muted);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .skills-section .toolkit-status strong {
+  color: var(--brand-strong);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .skills-section .toolkit-module {
+  border-color: var(--line);
+  padding: 1.25rem 1rem;
+  background: transparent !important;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .skills-section .toolkit-module:is(:hover, :focus-within) {
+  color: var(--ink);
+  border-color: var(--line-strong);
+  background: var(--bg-elevated) !important;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .skills-section .skill-badge {
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  color: var(--brand-strong);
+  background: var(--bg-elevated);
+  font-weight: 500;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .skills-section .skill-badge:is(:hover, :focus-visible, .is-active) {
+  color: var(--on-brand) !important;
+  background: var(--brand-strong) !important;
+  border-color: var(--brand-strong) !important;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .toolkit-footer span {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--muted);
+  font-weight: 500;
+  padding: 0.45rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .journey-timeline {
+  gap: 0;
+  border-top: 1px solid var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .journey-timeline::before,
+html:is([data-theme="light"], [data-theme="dark"]) .timeline-item::before {
+  display: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .timeline-item {
+  margin: 0;
+  padding: 1.4rem 0;
+  display: grid;
+  grid-template-columns: minmax(145px, 0.24fr) minmax(0, 0.76fr);
+  gap: 0.5rem 1.5rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .timeline-item + .timeline-item {
+  margin-top: 0;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .timeline-item time {
+  grid-row: span 2;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--brand-strong);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .timeline-item h3,
+html:is([data-theme="light"], [data-theme="dark"]) .timeline-item p {
+  margin: 0;
+  grid-column: 2;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .collaborator-category + .collaborator-category {
+  margin-top: 2rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .collaborator-category > h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .collaborator-card {
+  align-items: start;
+  grid-template-columns: 48px minmax(0, 1fr);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .collaborator-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .collaborator-card img {
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--line);
+  box-shadow: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .collaborator-links button,
+html:is([data-theme="light"], [data-theme="dark"]) .collaborator-links a {
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .collaborator-links :is(a, button):is(:hover, :focus-visible),
+html:is([data-theme="light"], [data-theme="dark"]) .hero .hero-social a:is(:hover, :focus-visible) {
+  color: var(--brand-strong);
+  background: var(--brand-soft);
+  box-shadow: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-preview-card,
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-preview-card:hover {
+  padding: 0;
+  border: 0;
+  background: transparent !important;
+  box-shadow: none;
+  transform: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-preview-stack {
+  border: 0;
+  min-height: 240px;
+  aspect-ratio: 16 / 9;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-preview-stack figure {
+  inset: 0;
+  border-radius: 6px;
+  box-shadow: none;
+  transform: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-preview-stack img {
+  object-position: center;
+  filter: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .contact-section {
+  color: var(--ink);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .contact-section :is(h2, h3, .contact-card a) {
+  color: var(--ink);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .contact-section :is(p, .contact-card span) {
+  color: var(--muted);
+  letter-spacing: 0;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .contact-section .contact-card a {
+  color: var(--link-color);
+  text-decoration-color: var(--line-strong);
+  font-weight: 600;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .contact-card-grid {
+  border-bottom: 0;
+  gap: 0 1.5rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .contact-section .contact-card,
+html:is([data-theme="light"], [data-theme="dark"]) .contact-section .contact-card:hover {
+  min-height: auto;
+  padding: 1rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent !important;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .contact-card > a {
+  display: block;
+  margin-top: 0.4rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .site-footer {
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .footer-layout {
+  min-height: 80px;
+}
+
+/* Secondary pages and dialogs share the same typography and surfaces. */
+html:is([data-theme="light"], [data-theme="dark"]) :is(.research-detail-hero, .mab-hero) {
+  padding-block: 3.5rem;
+  color: var(--ink);
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(.research-detail-layout, .mab-hero-layout) {
+  min-height: 0;
+  padding-block: 0;
+  gap: 2.5rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(.research-detail-hero h1, .mab-hero h1, .gallery-hero h1, .cv-hero h1) {
+  font-size: 3.25rem;
+  color: var(--ink);
+  line-height: 1.12;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(.research-compass, .decision-loop, .mab-mini-card) {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface-tint);
+  box-shadow: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .research-compass .compass-node text {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .research-compass .compass-node.center text {
+  fill: var(--on-brand);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .research-compass .compass-node:not(.center) circle {
+  r: 39px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .mab-mini-card::before {
+  display: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .mab-mini-card h2 {
+  font-size: 1.5rem;
+  color: var(--ink);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .mab-mini-card p {
+  color: var(--muted);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .mab-game-shell,
+html:is([data-theme="light"], [data-theme="dark"]) .mab-arm {
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(.mab-scoreboard article, .mab-arm, .mab-panel, .mab-history) {
+  background: var(--bg-soft);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .mab-arm.is-best-guess {
+  background: var(--brand-soft);
+  border-color: var(--brand);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .mab-arm:is(:hover, :focus-visible, .is-last) {
+  transform: none;
+  box-shadow: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-hero {
+  min-height: 0;
+  color: var(--ink);
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-hero-bg {
+  display: none;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-hero-layout {
+  min-height: 0;
+  padding-block: 2.5rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-hero h1 {
+  text-wrap: wrap;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-hero p:not(.eyebrow) {
+  color: var(--muted);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-page-grid {
+  column-gap: 14px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-page-grid .gallery-item {
+  margin-bottom: 14px;
+  border-radius: 5px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .gallery-page-grid .gallery-item img {
+  border-radius: 5px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .shared-papers-dialog {
+  width: min(680px, calc(100vw - 2rem));
+  max-height: calc(100dvh - 3rem);
+  color: var(--ink);
+  border-color: var(--line);
+  border-radius: 8px;
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .shared-papers-dialog h2 {
+  color: var(--ink);
+  font-size: 2rem;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .shared-papers-dialog :is(h3, a, .dialog-close) {
+  color: var(--brand-strong);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .shared-papers-dialog article {
+  border-top-color: var(--line);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .shared-papers-dialog article p {
+  color: var(--muted);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .cv-main {
+  max-width: 1000px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) .cv-hero {
+  border-bottom-color: var(--brand);
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(.cv-hero p, .cv-entry span) {
+  overflow-wrap: anywhere;
+}
+
+/* A single visible focus treatment, including light-on-dark icon states. */
+html:is([data-theme="light"], [data-theme="dark"]) :is(a, button, summary, input, .gallery-item):focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+}
+
+html:is([data-theme="light"], [data-theme="dark"]) :is(.theme-toggle, .nav-toggle, .dialog-close):focus-visible {
+  background: var(--brand-soft);
+  color: var(--brand-strong);
+  border-color: var(--brand);
+}
+
+@media (max-width: 1080px) {
+  html:is([data-theme="light"], [data-theme="dark"]) .hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 270px);
+    gap: 2rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .hero h1 {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 900px) {
+  html:is([data-theme="light"], [data-theme="dark"]) {
+    --section: 3rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(180px, 235px);
+    gap: 1.75rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .hero h1 {
+    font-size: 3rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .about-layout {
+    grid-template-columns: minmax(160px, 220px) minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .course-column:nth-child(n) {
+    padding-inline: 0;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .course-column + .course-column {
+    border-top: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 720px) {
+  html:is([data-theme="light"], [data-theme="dark"]) :is(.hero-grid, .about-layout) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.75rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .hero {
+    padding-block: 2.25rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .hero h1 {
+    font-size: 2.85rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) :is(.section-heading h2, .about-copy h2, .contact-copy h2, .gallery-preview-copy h2, .skills-section .section-heading h2) {
+    font-size: 2rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) :is(.research-detail-hero h1, .mab-hero h1, .gallery-hero h1, .cv-hero h1) {
+    font-size: 2.15rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .profile-card {
+    max-width: 300px;
+    justify-self: start;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .about-media {
+    max-width: 240px;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .interests-section .visual-card:nth-child(n) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .interests-section .network-visual .network-svg {
+    min-height: 0;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .publications-section .publication,
+  html:is([data-theme="light"], [data-theme="dark"]) .timeline-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .timeline-item :is(time, h3, p) {
+    grid-row: auto;
+    grid-column: 1;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .skills-section .toolkit-module {
+    padding-inline: 0;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .cv-page .nav {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.5rem;
+    padding-block: 0.6rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .cv-page .cv-nav-links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+
+  html:is([data-theme="light"], [data-theme="dark"]) .cv-page .theme-toggle {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
+/* Reconcile legacy dark-theme foreground and hover rules with shared surfaces. */
+html[data-theme="dark"] .section:not(.skills-section):not(.contact-section) :is(h2, h3, h4, strong) {
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .profile-card .profile-label,
+html[data-theme="dark"] .timeline-item time,
+html[data-theme="dark"] .mini-label,
+html[data-theme="dark"] .hero .eyebrow {
+  color: var(--brand-strong);
+}
+
+html[data-theme="dark"] .course-grid {
+  background: transparent !important;
+}
+
+html[data-theme="dark"] .gallery-preview-card,
+html[data-theme="dark"] .timeline-item {
+  background: transparent !important;
+}
+
+html[data-theme="dark"] .interests-section .visual-card:hover,
+html[data-theme="dark"] .collaborator-card:hover,
+html[data-theme="dark"] .group-card:hover {
+  background: var(--bg-soft) !important;
+}
+
+html[data-theme="dark"] .central-node text,
+html[data-theme="dark"] .research-compass .compass-node.center text,
+html[data-theme="dark"] .vs-text {
+  fill: var(--on-brand) !important;
+}
+
+html[data-theme="dark"] .mab-reveal .best-probability {
+  color: var(--on-brand);
+}
+
+html[data-theme="dark"] .shared-papers-dialog .dialog-close {
+  border-color: var(--line-strong);
+}
+
+@media print {
+  html:is([data-theme="light"], [data-theme="dark"]) .cv-main {
+    max-width: none;
+  }
+}

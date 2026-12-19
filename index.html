@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="minimal.css">
   <link rel="stylesheet" href="contrast-fixes.css">
+  <link rel="stylesheet" href="professional-light.css">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -53,7 +54,6 @@
   <header class="site-header" data-header>
     <nav class="nav shell" aria-label="Primary navigation">
       <a class="brand" href="#top" aria-label="Go to top">
-        <img class="brand-avatar" src="assets/profile/person-playing-3d-video-games-device.jpg" alt="Researcher wearing glasses and coding">
         <span class="brand-copy">
           <strong>Mudit Sharma</strong>
           <small>PhD researcher</small>
@@ -67,7 +67,7 @@
       </button>
 
       <div class="nav-links" data-nav-links>
-        <a href="#about">About</a>
+        <a href="#top">Home</a>
         <a href="#interests">Area of Research</a>
         <a href="#publications">Publications</a>
         <a href="#coursework">Coursework</a>
@@ -180,36 +180,6 @@
         </aside>
       </div>
       <div class="hero-scroll-cue" aria-hidden="true"><span></span></div>
-    </section>
-
-    <!--
-      SECTION: About
-      Purpose: Biography, mission, and professional positioning.
-      Update: Replace the paragraphs and mission statement with your specific story.
-    -->
-    <section class="section about-section" id="about">
-      <div class="shell about-layout">
-        <div class="about-media reveal theme-photo-frame">
-          <img class="theme-photo theme-photo-light about-photo-light-real" src="assets/profile/about-light-real.jpg" alt="Casual outdoor portrait of Mudit Sharma" width="1200" height="1600" loading="lazy">
-          <img class="theme-photo theme-photo-dark" src="assets/profile/profile-dark.jpg" alt="Professional black-and-white portrait of Mudit Sharma" width="1280" height="1230" loading="lazy">
-        </div>
-        <div class="about-copy reveal">
-          <p class="section-kicker">About Me</p>
-          <h2>Decision-making before all the evidence is in.</h2>
-          <p>
-            I am a PhD student in Computer Science and Engineering at the
-            Indian Institute of Technology Ropar, supervised by Dr. Shweta Jain.
-            My work focuses on optimization and sequential decision-making,
-            especially multi-armed bandits, dueling bandits, online learning,
-            and nonconvex optimization.
-          </p>
-          <blockquote>
-            My research goal is to design algorithms that are mathematically
-            reliable, computationally efficient, and useful when feedback is
-            partial, comparative, noisy, or expensive to obtain.
-          </blockquote>
-        </div>
-      </div>
     </section>
 
     <!--
@@ -743,9 +713,10 @@
             </p>
             <a class="button primary" href="gallery.html">Open Gallery</a>
           </div>
-          <div class="gallery-preview-stack" aria-hidden="true">
+          <div class="gallery-preview-stack">
             <figure>
-              <img src="assets/research/research-workspace.png" alt="">
+              <img class="theme-photo theme-photo-light" src="assets/conferences/neurips-sydney/IMG_3438.JPG" alt="Sydney Harbour Bridge across the water during the day" loading="lazy">
+              <img class="theme-photo theme-photo-dark" src="assets/conferences/neurips-sydney/IMG_3500.JPG" alt="Sydney Harbour Bridge illuminated at night" loading="lazy">
             </figure>
             <span>Conferences</span>
             <span>Research</span>
