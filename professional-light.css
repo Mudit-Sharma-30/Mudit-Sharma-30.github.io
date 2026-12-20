@@ -959,6 +959,39 @@ html:is([data-theme="light"], [data-theme="dark"]) :is(.cv-hero p, .cv-entry spa
   overflow-wrap: anywhere;
 }
 
+.cv-page .cv-last-updated {
+  margin-top: 1.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: right;
+}
+
+/* CV publication accents reuse the publication status palette in both themes. */
+.cv-page .cv-paper-status {
+  color: var(--working-ink, #385675);
+  font-weight: 600;
+}
+
+.cv-page .cv-venue {
+  display: inline;
+  padding: 0.12em 0.38em;
+  border-radius: 4px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cv-page .cv-venue-accepted {
+  color: var(--accepted-ink, #24584a);
+  background: var(--accepted-bg, #e4efe9);
+}
+
+.cv-page .cv-venue-review {
+  color: var(--review-ink, #80521f);
+  background: var(--review-bg, #f6ecdb);
+}
+
 /* A single visible focus treatment, including light-on-dark icon states. */
 html:is([data-theme="light"], [data-theme="dark"]) :is(a, button, summary, input, .gallery-item):focus-visible {
   outline: 3px solid var(--brand);
@@ -1125,8 +1158,86 @@ html[data-theme="dark"] .shared-papers-dialog .dialog-close {
   border-color: var(--line-strong);
 }
 
+.cv-page .cv-download {
+  margin-top: 1.25rem;
+}
+
+@page {
+  size: A4;
+  margin: 10mm 15mm 15mm;
+}
+
 @media print {
+  html:is([data-theme="light"], [data-theme="dark"]) {
+    --bg: #fff;
+    --bg-elevated: #fff;
+    --ink: #172b2d;
+    --text: #293d40;
+    --muted: #526568;
+    --line: #d4dfe0;
+    --brand: #23636a;
+    --brand-strong: #174d54;
+    --link-color: #175861;
+    --working-ink: #385675;
+    --accepted-ink: #24584a;
+    --accepted-bg: #e4efe9;
+    --review-ink: #80521f;
+    --review-bg: #f6ecdb;
+  }
+
   html:is([data-theme="light"], [data-theme="dark"]) .cv-main {
     max-width: none;
+    padding: 0;
+    margin-block: 0;
+  }
+
+  .cv-page {
+    background: white !important;
+    color: #172b2d !important;
+    font-size: 10pt;
+    animation: none;
+  }
+
+  .cv-page .cv-download,
+  .cv-page .scroll-progress {
+    display: none !important;
+  }
+
+  .cv-page .cv-hero {
+    padding-top: 0;
+    padding-bottom: 10pt;
+  }
+
+  .cv-page .cv-hero .section-kicker {
+    margin-top: 0;
+    margin-bottom: 3pt;
+  }
+
+  .cv-page .cv-hero h1 {
+    font-size: 28pt;
+  }
+
+  .cv-page .cv-hero p {
+    font-size: 10pt;
+  }
+
+  .cv-page .cv-section {
+    grid-template-columns: 100pt minmax(0, 1fr);
+    gap: 12pt;
+    padding-block: 10pt;
+    break-inside: auto;
+  }
+
+  .cv-page .cv-section h2 {
+    break-after: avoid;
+  }
+
+  .cv-page .cv-entry {
+    padding-bottom: 0;
+    break-inside: avoid;
+  }
+
+  .cv-page .cv-entry + .cv-entry {
+    margin-top: 7pt;
   }
 }

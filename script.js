@@ -770,6 +770,33 @@ document.querySelectorAll("[data-mab-game]").forEach((game) => {
   reset();
 });
 
+// Use GitHub's repository push timestamp, not the visitor's current date.
+const githubPushDate = document.querySelector("[data-github-push-date]");
+
+if (githubPushDate) {
+  const repository = githubPushDate.dataset.githubPushDate;
+  fetch(`https://api.github.com/repos/${repository}`)
+    .then((response) => {
+      if (!response.ok) throw new Error("GitHub date unavailable");
+      return response.json();
+    })
+    .then(({ pushed_at }) => {
+      if (typeof pushed_at !== "string") return;
+      const date = new Date(pushed_at);
+      if (Number.isNaN(date.getTime())) return;
+      githubPushDate.dateTime = date.toISOString();
+      githubPushDate.textContent = new Intl.DateTimeFormat("en-GB", {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        timeZone: "Asia/Kolkata"
+      }).format(date);
+    })
+    .catch(() => {
+      // Preserve the HTML fallback when offline or rate-limited.
+    });
+}
+
 const sections = [...document.querySelectorAll("main section[id]")];
 const navAnchors = [...document.querySelectorAll(".nav-links a")];
 
