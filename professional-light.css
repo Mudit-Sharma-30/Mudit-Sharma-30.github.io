@@ -305,6 +305,12 @@ html:is([data-theme="light"], [data-theme="dark"]) .portrait-frame {
   border-radius: 6px;
 }
 
+html:is([data-theme="light"], [data-theme="dark"]) .portrait-frame .theme-photo {
+  object-fit: cover;
+  object-position: center 74%;
+  filter: none;
+}
+
 html:is([data-theme="light"], [data-theme="dark"]) .profile-card-body {
   margin-top: 0.85rem;
   padding: 0.8rem 0 0;
@@ -969,6 +975,27 @@ html:is([data-theme="light"], [data-theme="dark"]) :is(.cv-hero p, .cv-entry spa
 }
 
 /* CV publication accents reuse the publication status palette in both themes. */
+.cv-page .cv-publication-heading {
+  margin: 1.15rem 0 0.9rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line);
+  color: var(--brand-strong);
+  font-size: 0.95rem;
+  font-weight: 700;
+  break-after: avoid;
+}
+
+.cv-page .cv-publication-heading:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.cv-page .cv-publication-empty {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
 .cv-page .cv-paper-status {
   color: var(--working-ink, #385675);
   font-weight: 600;
