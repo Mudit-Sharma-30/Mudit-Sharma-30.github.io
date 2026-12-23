@@ -32,27 +32,25 @@
         </span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle>
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <div class="nav-links" data-nav-links>
+      <div class="nav-links" data-nav-links id="primary-navigation">
         <a href="index.html#top">Home</a>
-        <a href="index.html#interests">Area of Research</a>
-        <a href="#research-interest">Research Interest</a>
-        <a href="#concepts">Concepts</a>
+        <a href="index.html#interests" class="active">Research</a>
         <a href="index.html#publications">Publications</a>
+        <a href="news.html">News</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="nav-cv" href="cv.html">CV</a>
         <details class="nav-more">
           <summary>More</summary>
           <div class="nav-more-menu">
-            <a href="index.html#coursework">Coursework</a>
-            <a href="index.html#teaching">Teaching</a>
-            <a href="index.html#collaborators">Collaborators</a>
             <a href="mab-game.html">MAB Game</a>
             <a href="gallery.html">Gallery</a>
-            <a href="cv.html">CV</a>
           </div>
         </details>
       </div>
@@ -70,7 +68,7 @@
     <!--
       PAGE: Detailed Research Interest
       Purpose: Explain the research area in a way visitors can understand.
-      Update: Replace placeholders with your exact projects, collaborators, and draft links.
+      Update: Keep the descriptions aligned with the public research areas.
     -->
     <section class="research-detail-hero" id="top" aria-label="Detailed research interest introduction">
       <div class="hero-bg" data-parallax aria-hidden="true"></div>
@@ -118,7 +116,7 @@
       <div class="shell">
         <div class="section-heading reveal">
           <p class="section-kicker">Research Interest</p>
-          <h2>Active research directions.</h2>
+          <h2>Research themes</h2>
           <p>I design algorithms with provable guarantees for partial, comparative, and changing feedback.</p>
         </div>
 

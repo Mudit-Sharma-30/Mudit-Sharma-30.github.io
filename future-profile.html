@@ -15,7 +15,6 @@
   <meta property="og:image" content="https://mudit-sharma-30.github.io/assets/research/research-workspace.png">
   <meta name="theme-color" content="#0d4f49">
   <title>Mudit Sharma | Bandits Researcher at IIT Ropar</title>
-  <link rel="preload" href="assets/research/research-workspace.png" as="image">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="minimal.css">
   <link rel="stylesheet" href="contrast-fixes.css">
@@ -23,22 +22,32 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Mudit Sharma",
-      "jobTitle": "PhD Student in Computer Science and Engineering",
-      "affiliation": {
-        "@type": "CollegeOrUniversity",
-        "name": "Indian Institute of Technology Ropar"
-      },
-      "email": "mailto:mudit.25csz0001@iitrpr.ac.in",
-      "url": "https://github.com/Mudit-Sharma-30"
+      "@type": "ProfilePage",
+      "url": "https://mudit-sharma-30.github.io/",
+      "dateModified": "2026-12-23",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://mudit-sharma-30.github.io/#mudit-sharma",
+        "name": "Mudit Sharma",
+        "url": "https://mudit-sharma-30.github.io/",
+        "jobTitle": "PhD Student in Computer Science and Engineering",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Indian Institute of Technology Ropar",
+          "url": "https://www.iitrpr.ac.in/"
+        },
+        "email": "mailto:mudit.25csz0001@iitrpr.ac.in",
+        "sameAs": [
+          "https://github.com/Mudit-Sharma-30",
+          "https://www.linkedin.com/in/mudit-sharma-komu290220/"
+        ],
+        "knowsAbout": ["Multi-Armed Bandits", "Dueling Bandits", "Online Learning", "Nonconvex Optimization", "Preference Learning"]
+      }
     }
   </script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
-
   <header class="site-header" data-header>
     <nav class="nav shell" aria-label="Primary navigation">
       <a class="brand" href="#top" aria-label="Go to top">
@@ -48,28 +57,25 @@
         </span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle>
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <div class="nav-links" data-nav-links>
+      <div class="nav-links" data-nav-links id="primary-navigation">
         <a href="#top">Home</a>
-        <a href="#interests">Area of Research</a>
+        <a href="#interests">Research</a>
         <a href="#publications">Publications</a>
-        <a href="#coursework">Coursework</a>
-        <a href="#teaching">Teaching</a>
+        <a href="news.html">News</a>
+        <a href="#about">About</a>
         <a href="#contact">Contact</a>
+        <a class="nav-cv" href="cv.html">CV</a>
         <details class="nav-more">
           <summary>More</summary>
           <div class="nav-more-menu">
-            <a href="research-interests.html">Research Interest</a>
             <a href="mab-game.html">MAB Game</a>
-            <a href="#skills">Skills</a>
-            <a href="#collaborators">Collaborators</a>
             <a href="gallery.html">Gallery</a>
-            <a href="cv.html">CV</a>
           </div>
         </details>
       </div>
@@ -84,228 +90,97 @@
   </header>
 
   <main id="main">
-    <!--
-      SECTION: Random Quote
-      Purpose: A lightweight, memorable opening that changes on click.
-      Update: Edit data-quotes with short quotes, jokes, or research reminders.
-      Add entries: Separate each quote with a vertical bar.
-    -->
-    <section class="quote-strip" id="top" aria-label="Random research quote">
+    <section class="quote-strip" aria-label="Random research quote">
       <div class="shell quote-card">
         <p data-random-quote data-quotes="Explore first, regret later. Preferably in a theorem.|A bandit problem is just decision-making with suspense.|Today's tiny lemma is tomorrow's politely typeset result.|If the proof is stuck, hydrate the mathematician.|The algorithm is confident. The confidence interval is less impressed.|My research area has arms. None of them help with carrying groceries.|Some days the best baseline is a clean notebook and a second cup of patience.|The best arm is hidden. That feels personal, but we proceed.|I trust the plot, but I still ask for error bars.|Research plan: read, doubt, simulate, repeat.|A clean baseline is self-care for algorithms.|Exploration is curiosity with a budget.|Regret is not failure; it is accounting with opinions.|If all arms look equal, the theorem is either elegant or hiding something.|Good experiments start with boring filenames.|A preference label is a tiny vote from uncertainty.|Online learning exists because data refuses to arrive all at once.|The algorithm explored. The advisor asked for ablations.|A small proof is still a proof. Give it a nice name.|When in doubt, plot the regret curve and breathe.|The proof works beautifully, except for the part where it works.|Reviewer two has entered the action space.|One does not simply optimize a nonconvex function. One negotiates with it.|Coffee is an unbiased estimator of productivity. Citation needed.|The simulation finished. Naturally, I changed one parameter.|Every elegant theorem began as a suspicious-looking inequality.|My code has no regrets. The algorithm keeps track of them all.|Today is a good day to name that lemma.|The deadline is fixed. The action space is continuous.|Preference feedback: because asking for a score was apparently too easy.">Explore first, regret later. Preferably in a theorem.</p>
         <button class="quote-button" type="button" data-random-quote-button>New quote</button>
       </div>
     </section>
-
-    <!--
-      SECTION: Hero
-      Purpose: First impression for the long-term personal brand.
-      Update: Replace name, role, short introduction, keywords, social links, and CV link.
-      Add entries: Add more keyword chips inside .keyword-row and more links inside .hero-social.
-    -->
-    <section class="hero" aria-label="Introduction">
-      <div class="hero-bg" data-parallax aria-hidden="true"></div>
-      <div class="hero-grid shell">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Bandits | Online Learning | Optimization | Teaching</p>
+    <section class="hero" id="top" aria-label="Introduction">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">PhD researcher &middot; IIT Ropar</p>
           <h1>Mudit Sharma</h1>
-          <p class="role-line">
-            <span>Currently:</span> PhD Student in Computer Science and Engineering at IIT Ropar
-          </p>
-          <p class="typing-line">
-            I work on <span data-typing data-phrases="multi-armed bandits|dueling bandits|online learning|nonconvex optimization|continuous action spaces|sequential decision-making"></span>
-          </p>
-          <p class="hero-summary">
-            I develop theoretically principled and computationally efficient
-            algorithms for learning and decision-making under uncertainty.
-          </p>
-
-          <div class="keyword-row" aria-label="Research keywords">
-            <span>Multi-Armed Bandits</span>
-            <span>Dueling Bandits</span>
-            <span>Online Learning</span>
-            <span>Nonconvex Optimization</span>
-            <span>Continuous Action Spaces</span>
-          </div>
-
+          <p class="role-line">Computer Science and Engineering, Indian Institute of Technology Ropar</p>
+          <p class="hero-summary">I develop algorithms for learning and decision-making under uncertainty, with a focus on bandits, online learning, and optimization over continuous and nonconvex action spaces.</p>
+          <p class="hero-affiliation">Advisor: <a href="https://sites.google.com/site/shwetajainiisc/home">Dr. Shweta Jain</a> &middot; <a href="https://gtmliitrpr.github.io/">GTML Lab</a></p>
           <div class="hero-actions">
-            <a class="button primary" href="Resume_Mudit_Sharma.pdf" target="_blank" rel="noreferrer">Open Resume</a>
-            <a class="button secondary" href="research-interests.html">Research Interest</a>
-            <a class="button secondary" href="mab-game.html">Play MAB Game</a>
+            <a class="button primary" href="cv.html">Curriculum Vitae</a>
+            <a class="button secondary" href="#publications">Publications</a>
+            <a class="button secondary" href="Resume_Mudit_Sharma.pdf">Resume PDF</a>
           </div>
-
           <div class="hero-social" aria-label="Professional links">
-            <a href="https://scholar.google.com/citations?user=CRTiGR0AAAAJ&hl=en">Google Scholar</a>
+            <a href="https://scholar.google.com/citations?user=CRTiGR0AAAAJ&amp;hl=en">Google Scholar</a>
             <a href="https://orcid.org/0009-0006-1552-3009">ORCID</a>
             <a href="https://github.com/Mudit-Sharma-30">GitHub</a>
             <a href="https://www.linkedin.com/in/mudit-sharma-komu290220/">LinkedIn</a>
           </div>
         </div>
-
-        <aside class="profile-card reveal" aria-label="Profile summary">
+        <aside class="profile-card" aria-label="Profile portraits">
           <div class="portrait-frame theme-photo-frame">
             <img class="theme-photo theme-photo-light" src="assets/IMG_3158.JPG" alt="Mudit Sharma at Sydney Harbour in daylight" width="3464" height="4618">
             <img class="theme-photo theme-photo-dark" src="assets/IMG_2910.JPG" alt="Mudit Sharma by the illuminated Sydney waterfront" width="3024" height="4032">
           </div>
-          <div class="profile-card-body">
-            <p class="profile-label">Research profile</p>
-            <h2>Algorithms for uncertain decisions.</h2>
-            <dl class="profile-facts">
-              <div>
-                <dt>Affiliation</dt>
-                <dd>IIT Ropar</dd>
-              </div>
-              <div>
-                <dt>Advisor</dt>
-                <dd>Dr. Shweta Jain</dd>
-              </div>
-              <div>
-                <dt>Location</dt>
-                <dd>Punjab, India</dd>
-              </div>
-            </dl>
-          </div>
         </aside>
       </div>
-      <div class="hero-scroll-cue" aria-hidden="true"><span></span></div>
     </section>
 
-    <!--
-      SECTION: Area of Research
-      Purpose: Explain bandits, online learning, preference learning, and learning theory with compact visuals.
-      Update: Edit card titles, captions, and graph node labels as your research scope changes.
-      Add entries: Add another .visual-card and keep SVG text short for mobile readability.
-    -->
+    <section class="section recent-news-section" id="recent-news">
+      <div class="shell">
+        <div class="section-heading"><h2>Recent News</h2></div>
+        <ul class="news-list compact-news">
+          <li class="news-entry"><time datetime="2026-12-22">22 Dec 2026</time> &mdash; Our comparator-path dynamic regret paper was accepted as a proceedings paper at AAMAS 2027.</li>
+          <li class="news-entry"><time datetime="2026-12-08">8 Dec 2026</time> &mdash; Our dueling bandits paper was scheduled for the NeurIPS 2026 poster session in Sydney.</li>
+          <li class="news-entry"><time datetime="2026-11-28">28 Nov 2026</time> &mdash; Received an ACM travel grant to attend NeurIPS 2026 in Sydney, Australia.</li>
+          <li class="news-entry"><time datetime="2026-09-28">28 Sep 2026</time> &mdash; Our Lipschitz dueling bandits paper was accepted as a proceedings paper at NeurIPS 2026.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section publications-section" id="publications">
+      <div class="shell">
+        <div class="section-heading heading-with-link"><h2>Selected Publications</h2><a class="section-link" href="https://scholar.google.com/citations?user=CRTiGR0AAAAJ&amp;hl=en">Google Scholar</a></div>
+        <div class="publication-list">
+          <article class="publication" id="publication-comparator">
+            <div class="pub-index">2027</div>
+            <div class="pub-body">
+              <h3>Comparator-Path Dynamic Regret for Adversarial Lipschitz Bandits with Two-Query Feedback</h3>
+              <p class="paper-authors"><strong>Mudit Sharma</strong>, Vaneet Aggarwal, Shweta Jain, and Ganesh Ghalme.</p>
+              <p class="paper-venue"><em>Proceedings of the International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)</em>. CORE Rank: A.</p>
+              <span class="status-pill">Accepted &middot; To appear</span>
+            </div>
+          </article>
+          <article class="publication" id="publication-lipschitz">
+            <div class="pub-index">2026</div>
+            <div class="pub-body">
+              <h3><a class="paper-title-link" href="https://arxiv.org/abs/2604.00523">Lipschitz Dueling Bandits over Continuous Action Spaces</a></h3>
+              <p class="paper-authors"><strong>Mudit Sharma</strong>, Shweta Jain, Vaneet Aggarwal, and Ganesh Ghalme.</p>
+              <p class="paper-venue"><em>Advances in Neural Information Processing Systems (NeurIPS 2026)</em>. CORE Rank: A*.</p>
+              <span class="status-pill">Accepted &middot; To appear</span>
+              <div class="resource-links">
+                <a href="https://arxiv.org/abs/2604.00523">arXiv</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section interests-section" id="interests">
       <div class="shell">
-        <div class="section-heading reveal">
-          <p class="section-kicker">Area of Research</p>
-          <h2>Learning through decisions and feedback.</h2>
-          <p>
-            My work studies decision-making systems that must learn from partial
-            feedback: choosing actions, comparing alternatives, and improving
-            policies while uncertainty remains, including continuous and
-            nonconvex action spaces.
-          </p>
-        </div>
-
-        <div class="interest-visual-grid">
-          <article class="visual-card bandit-visual reveal" aria-labelledby="bandit-title">
+        <div class="section-heading heading-with-link"><h2>Research Areas</h2><a class="section-link" href="research-interests.html">Research notes</a></div>
+        <div class="research-overview">
+          <div class="research-topics">
+            <article><h3>Bandit algorithms and preference learning</h3><p>Sequential learning from limited rewards and noisy pairwise comparisons, with an emphasis on balancing exploration and exploitation.</p></article>
+            <article><h3>Online learning and dynamic regret</h3><p>Adaptive decision rules for changing and adversarial environments, with regret measured against evolving comparators.</p></article>
+            <article><h3>Nonconvex optimization</h3><p>Learning over continuous and nonconvex action spaces using Lipschitz structure and limited feedback to guide exploration.</p></article>
+          </div>
+          <article class="visual-card network-visual" aria-labelledby="network-title">
             <div class="visual-card-copy">
-              <span class="mini-label">Multi-Armed Bandits</span>
-              <h3 id="bandit-title">Pick an arm, observe a reward, learn the best choice.</h3>
-              <p>Each pull gives only partial feedback, so the algorithm must learn from experience.</p>
-            </div>
-            <svg class="bandit-svg" viewBox="0 0 360 190" role="img" aria-label="Animated four-arm bandit machine with reward signals">
-              <rect class="machine-body" x="38" y="30" width="284" height="132" rx="18"></rect>
-              <g class="bandit-arm arm-one">
-                <line x1="96" y1="72" x2="96" y2="128"></line>
-                <circle cx="96" cy="60" r="17"></circle>
-                <rect x="76" y="128" width="40" height="18" rx="6"></rect>
-              </g>
-              <g class="bandit-arm arm-two">
-                <line x1="152" y1="72" x2="152" y2="128"></line>
-                <circle cx="152" cy="60" r="17"></circle>
-                <rect x="132" y="128" width="40" height="18" rx="6"></rect>
-              </g>
-              <g class="bandit-arm arm-three best-arm">
-                <line x1="208" y1="72" x2="208" y2="128"></line>
-                <circle cx="208" cy="60" r="17"></circle>
-                <rect x="188" y="128" width="40" height="18" rx="6"></rect>
-              </g>
-              <g class="bandit-arm arm-four">
-                <line x1="264" y1="72" x2="264" y2="128"></line>
-                <circle cx="264" cy="60" r="17"></circle>
-                <rect x="244" y="128" width="40" height="18" rx="6"></rect>
-              </g>
-              <g class="reward-dots">
-                <circle cx="208" cy="36" r="4"></circle>
-                <circle cx="225" cy="24" r="4"></circle>
-                <circle cx="191" cy="23" r="4"></circle>
-              </g>
-              <text x="180" y="178" text-anchor="middle">reward feedback arrives one pull at a time</text>
-            </svg>
-          </article>
-
-          <article class="visual-card explore-visual reveal" data-explore-card aria-labelledby="explore-title">
-            <div class="visual-card-copy">
-              <span class="mini-label">Exploration vs Exploitation</span>
-              <h3 id="explore-title">Should we test a new option or use what seems best?</h3>
-              <p data-explore-caption>Move the control to see the decision policy shift.</p>
-            </div>
-            <svg class="explore-svg" viewBox="0 0 360 170" role="img" aria-label="Interactive balance between exploration and exploitation">
-              <line class="balance-track" x1="58" y1="82" x2="302" y2="82"></line>
-              <circle class="balance-node explore-node" cx="76" cy="82" r="28"></circle>
-              <circle class="balance-node exploit-node" cx="284" cy="82" r="28"></circle>
-              <path class="balance-arc" d="M76 82C130 25 230 25 284 82"></path>
-              <circle class="balance-marker" cx="180" cy="48" r="11" data-explore-marker></circle>
-              <text x="76" y="136" text-anchor="middle">explore</text>
-              <text x="284" y="136" text-anchor="middle">exploit</text>
-              <text class="balance-percent" x="180" y="154" text-anchor="middle" data-explore-output>50% exploration</text>
-            </svg>
-            <label class="explore-control">
-              Strategy balance
-              <input type="range" min="0" max="100" value="50" data-explore-slider>
-            </label>
-          </article>
-
-          <article class="visual-card nonconvex-visual reveal" aria-labelledby="nonconvex-title">
-            <div class="visual-card-copy">
-              <span class="mini-label">Nonconvex Action Spaces</span>
-              <h3 id="nonconvex-title">Optimize over landscapes where the best action is not obvious.</h3>
-              <p>Continuous choices can create many local peaks, so the learner needs principled exploration and efficient search.</p>
-            </div>
-            <svg class="landscape-svg" viewBox="0 0 380 210" role="img" aria-label="Nonconvex optimization landscape with candidate actions and best region">
-              <path class="landscape-fill" d="M28 168C58 120 78 148 105 100C132 52 157 142 185 94C214 45 236 54 260 91C284 128 309 60 352 32V180H28Z"></path>
-              <path class="landscape-line" d="M28 168C58 120 78 148 105 100C132 52 157 142 185 94C214 45 236 54 260 91C284 128 309 60 352 32"></path>
-              <line class="landscape-axis" x1="28" y1="180" x2="352" y2="180"></line>
-              <g class="candidate-points">
-                <circle cx="105" cy="100" r="6"></circle>
-                <circle cx="185" cy="94" r="6"></circle>
-                <circle class="best-point" cx="352" cy="32" r="8"></circle>
-                <circle cx="260" cy="91" r="6"></circle>
-              </g>
-              <path class="search-path" d="M54 158C90 116 115 110 145 136C175 162 205 61 241 72C286 86 305 55 352 32"></path>
-              <text x="190" y="202" text-anchor="middle">continuous action search across local optima</text>
-            </svg>
-          </article>
-
-          <article class="visual-card duel-visual reveal" aria-labelledby="duel-title">
-            <div class="visual-card-copy">
-              <span class="mini-label">Dueling Bandits</span>
-              <h3 id="duel-title">Learn from pairwise preferences instead of numeric scores.</h3>
-              <p>Two actions are compared; the winner updates the learner's belief about preference.</p>
-            </div>
-            <svg class="duel-svg" viewBox="0 0 360 190" role="img" aria-label="Animated pairwise comparison between two options">
-              <g class="duel-option option-a">
-                <rect x="40" y="52" width="102" height="86" rx="14"></rect>
-                <text x="91" y="91" text-anchor="middle">A</text>
-                <text x="91" y="120" text-anchor="middle">policy</text>
-              </g>
-              <g class="duel-option option-b">
-                <rect x="218" y="52" width="102" height="86" rx="14"></rect>
-                <text x="269" y="91" text-anchor="middle">B</text>
-                <text x="269" y="120" text-anchor="middle">policy</text>
-              </g>
-              <circle class="vs-orb" cx="180" cy="95" r="25"></circle>
-              <text class="vs-text" x="180" y="101" text-anchor="middle">vs</text>
-              <path class="preference-flow flow-a" d="M154 82C170 65 190 65 206 82"></path>
-              <path class="preference-flow flow-b" d="M206 113C190 132 170 132 154 113"></path>
-              <g class="winner-badge">
-                <circle cx="269" cy="43" r="13"></circle>
-                <path d="M262 43l5 5 10-11"></path>
-              </g>
-              <text x="180" y="168" text-anchor="middle">feedback: B is preferred to A</text>
-            </svg>
-          </article>
-
-          <article class="visual-card network-visual reveal" aria-labelledby="network-title">
-            <div class="visual-card-copy">
-              <span class="mini-label">Research Map</span>
-              <h3 id="network-title">A connected view of my research area.</h3>
+              <h3 id="network-title">Research map</h3>
               <p>Bandits sit at the intersection of sequential decisions, preferences, online learning, optimization, and theory.</p>
             </div>
-            <svg class="network-svg" viewBox="0 0 420 260" role="img" aria-label="Network graph connecting bandits, online learning, nonconvex optimization, preference learning, and learning theory">
+            <svg class="network-svg" viewBox="32 0 360 235" role="img" aria-label="Network graph connecting bandits, online learning, nonconvex optimization, preference learning, and learning theory">
               <g class="network-links">
                 <line x1="210" y1="128" x2="82" y2="70"></line>
                 <line x1="210" y1="128" x2="92" y2="190"></line>
@@ -352,428 +227,85 @@
       </div>
     </section>
 
-    <!--
-      SECTION: Publications
-      Purpose: Published papers, under-review manuscripts, and working papers.
-      Update: Edit data-status and data-year values so filters work correctly.
-      Add entries: Copy one .publication item and update title, authors, venue, year, and links.
-    -->
-    <section class="section publications-section" id="publications">
+    <section class="section ongoing-section" id="ongoing-research">
       <div class="shell">
-        <div class="section-heading reveal">
-          <p class="section-kicker">Publications</p>
-          <h2>Research papers and current work.</h2>
+        <div class="section-heading"><h2>Ongoing Research</h2></div>
+        <div class="ongoing-grid">
+          <article class="direction-card" id="fairness-research">
+            <h3 id="publication-fairness">Fairness in learning from pairwise preferences</h3>
+            <p>How can a learner balance fairness and utility when decisions are guided by noisy comparisons?</p>
+          </article>
+          <article class="direction-card">
+            <h3>Improving Dueling Bandits</h3>
+            <p>I investigate how to choose comparisons more efficiently and improve regret guarantees under preference feedback, including changing environments.</p>
+          </article>
+          <article class="direction-card">
+            <h3>Finding equilibria using comparison feedback</h3>
+            <p>Can we identify equilibria with sparse support using pairwise comparisons in place of direct payoff observations?</p>
+          </article>
         </div>
+      </div>
+    </section>
 
-        <div class="filter-bar reveal" aria-label="Publication filters">
-          <div class="filter-group" role="group" aria-label="Filter by status">
-            <button class="filter-button active" type="button" data-publication-filter="accepted">Accepted / Published</button>
-            <button class="filter-button" type="button" data-publication-filter="review">Under Review</button>
-            <button class="filter-button" type="button" data-publication-filter="working">Working Papers</button>
+    <section class="section about-section" id="about">
+      <div class="shell">
+        <div class="section-heading heading-with-link"><h2>About &amp; Teaching</h2><a class="section-link" href="cv.html">Full CV</a></div>
+        <div class="about-brief-grid">
+          <div class="about-brief">
+            <p>I am a PhD student at IIT Ropar, advised by <a href="https://sites.google.com/site/shwetajainiisc/home">Dr. Shweta Jain</a> and affiliated with the <a href="https://gtmliitrpr.github.io/">GTML Lab</a> in the <a href="https://cse.iitrpr.ac.in/">Department of Computer Science and Engineering</a>. I previously worked as a Junior Research Fellow at IIT Ropar (August 2024 to June 2025).</p>
+            <p id="coursework">I completed my B.Tech. in CSE at Chandigarh University (2020&ndash;2024) and qualified GATE in 2024 and 2025.</p>
+            <p id="skills">Programming and research tools: Python, C++, Java, LaTeX, Linux, Docker and AWS.</p>
+            <div class="resource-links" id="life"><a href="cv.html">Curriculum vitae</a><a href="Resume_Mudit_Sharma.pdf">Resume PDF</a><a href="gallery.html">Gallery</a></div>
+          </div>
+          <div class="teaching-brief" id="teaching">
+            <h3>Teaching Assistant, IIT Ropar</h3>
+            <ul class="teaching-list-compact">
+              <li><span>Semester 1<br>Summer 2025</span><div><strong>GE 103: Introduction to Programming</strong><p>Dr. Shweta Jain and Dr. Shashi Shekhar Jha</p></div></li>
+              <li><span>Semester 2<br>Winter 2025</span><div><strong>AI111: Mathematical Foundations of AI</strong><p>Dr. Puneet Kumar and Dr. Shweta Jain</p></div></li>
+              <li><span>Semester 3<br>Summer 2026</span><div><strong>CS203: Data Structures</strong><p>Dr. Shweta Jain and Dr. Swapnil Dhalmal</p></div></li>
+            </ul>
           </div>
         </div>
-
-        <div class="publication-list" data-publication-list>
-          <div class="publication reveal" id="publication-lipschitz" data-status="accepted" data-year="2026">
-            <div class="pub-index">2026</div>
-            <div class="pub-body">
-              <span class="status-pill">Accepted</span>
-              <h3><a class="paper-title-link" href="https://arxiv.org/abs/2604.00523" target="_blank" rel="noopener noreferrer">Lipschitz Dueling Bandits over Continuous Action Spaces.</a></h3>
-              <p><strong>Mudit Sharma</strong>, Shweta Jain, Vaneet Aggarwal, and Ganesh Ghalme.</p>
-              <p><em>Advances in Neural Information Processing Systems (NeurIPS 2026)</em>. To appear. CORE Rank: A*.</p>
-              <div class="pub-links">
-                <a href="https://scholar.google.com/citations?user=CRTiGR0AAAAJ&amp;hl=en">Scholar Profile</a>
-                <a href="Resume_Mudit_Sharma.pdf" target="_blank" rel="noreferrer">Resume</a>
-              </div>
+        <section class="collaboration-details" id="collaborators" aria-labelledby="collaborators-heading">
+          <h2 id="collaborators-heading">Collaborators &amp; Research Groups</h2>
+          <div class="collaboration-grid">
+            <div>
+              <h3>Faculty collaborators</h3>
+              <ul class="people-list">
+                <li><a href="https://sites.google.com/site/shwetajainiisc/home">Dr. Shweta Jain</a><span>IIT Ropar &middot; Advisor and Assistant Professor</span><button type="button" data-shared-papers-open="shweta">Shared publications</button></li>
+                <li><a href="https://www.cs.purdue.edu/people/faculty/vaneet.html">Vaneet Aggarwal</a><span>Purdue University &middot; Reilly Professor and Faculty Scholar</span><button type="button" data-shared-papers-open="faculty">Shared publications</button></li>
+                <li><a href="https://www.iith.ac.in/ai/ganeshghalme/">Ganesh Ghalme</a><span>IIT Hyderabad &middot; Assistant Professor, Department of AI</span><button type="button" data-shared-papers-open="faculty">Shared publications</button></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Student collaborators</h3>
+              <ul class="people-list">
+                <li><strong>Satvik Shrivastava</strong><span>B.Tech., IIT Ropar (2022&ndash;2026)</span></li>
+                <li><strong>Ashish Gupta</strong><span>B.Tech., IIT Ropar (2022&ndash;2026)</span></li>
+              </ul>
+              <a href="#fairness-research">Research on fairness and preference feedback</a>
+              <h3 class="group-heading">Research groups</h3>
+              <p><a href="https://cse.iitrpr.ac.in/">CSE, IIT Ropar</a> &middot; <a href="https://gtmliitrpr.github.io/">GTML Lab</a></p>
             </div>
           </div>
-          <article class="publication reveal" data-status="accepted" data-year="2027">
-            <div class="pub-index">2027</div>
-            <div class="pub-body">
-              <span class="status-pill">Accepted</span>
-              <h3>Comparator-Path Dynamic Regret for Adversarial Lipschitz Bandits with Two-Query Feedback</h3>
-              <p><strong>Mudit Sharma</strong>, Vaneet Aggarwal, Shweta Jain, and Ganesh Ghalme.</p>
-              <p>Proceedings of the <em>International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)</em>. To appear. CORE Rank: A.</p>
-            </div>
-          </article>
-          <article class="publication reveal" id="publication-fairness" data-status="working" data-year="2027">
-            <div class="pub-index">WP 01</div>
-            <div class="pub-body">
-              <span class="status-pill">Working Paper</span>
-              <h3>Fairness-Aware Dueling Bandit.</h3>
-              <p><strong>Satvik Shrivastava</strong>, Ashish Gupta, Mudit Sharma, and Shweta Jain.</p>
-            </div>
-          </article>
-          <article class="publication reveal" data-status="working" data-year="2026">
-            <div class="pub-index">WP 02</div>
-            <div class="pub-body"><span class="status-pill">Working Paper</span><h3>Adversarial Dueling Bandit under Preference Feedback.</h3></div>
-          </article>
-          <article class="publication reveal" data-status="working" data-year="2026">
-            <div class="pub-index">WP 03</div>
-            <div class="pub-body"><span class="status-pill">Working Paper</span><h3>Improving Dueling Bandits.</h3></div>
-          </article>
-          <article class="publication reveal" data-status="working" data-year="2026">
-            <div class="pub-index">WP 04</div>
-            <div class="pub-body"><span class="status-pill">Working Paper</span><h3>Envy-FreeCake Cutting Only Using Preference Feedback.</h3></div>
-          </article>
-          <article class="publication reveal" data-status="working" data-year="2026">
-            <div class="pub-index">WP 05</div>
-            <div class="pub-body"><span class="status-pill">Working Paper</span><h3>Computing Sparse Equilibria Using Dueling Feedback.</h3></div>
-          </article>
-        </div>
+        </section>
       </div>
     </section>
 
-    <!--
-      SECTION: Coursework
-      Purpose: Completed coursework grouped by training area.
-      Update: Replace course names, codes, and semesters.
-      Add entries: Copy an li inside the right category, or add a new .course-column.
-    -->
-    <section class="section coursework-section" id="coursework">
-      <div class="shell">
-        <div class="section-heading reveal">
-          <p class="section-kicker">Coursework</p>
-          <h2>Academic training behind the research.</h2>
-        </div>
-
-        <div class="course-grid">
-          <article class="course-column reveal">
-            <h3>Doctoral Training</h3>
-            <ul class="course-list">
-              <li><strong>Ph.D. CSE</strong><span>Indian Institute of Technology Ropar | 2025-present</span></li>
-              <li><strong>CGPA</strong><span>8.47 / 10</span></li>
-              <li><strong>Advisor</strong><span>Dr. Shweta Jain</span></li>
-            </ul>
-          </article>
-          <article class="course-column reveal">
-            <h3>Undergraduate Foundation</h3>
-            <ul class="course-list">
-              <li><strong>B.Tech. CSE</strong><span>Chandigarh University | 2020-2024</span></li>
-              <li><strong>CGPA</strong><span>7.81 / 10</span></li>
-              <li><strong>Preparation</strong><span>Qualified GATE in 2024 and 2025</span></li>
-            </ul>
-          </article>
-          <article class="course-column reveal">
-            <h3>Research Preparation</h3>
-            <ul class="course-list">
-              <li><strong>Online Learning</strong><span>Sequential decisions, regret, and adaptive algorithms</span></li>
-              <li><strong>Bandit Theory</strong><span>Multi-armed and dueling bandits with preference feedback</span></li>
-              <li><strong>Optimization</strong><span>Stochastic and nonconvex optimization for action spaces</span></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section skills-section" id="skills">
-      <div class="shell">
-        <div class="section-heading reveal">
-          <p class="section-kicker">Technical Toolkit</p>
-          <h2>Theory, code, and experiments.</h2>
-          <p>
-            My current stack supports algorithm design, theoretical analysis,
-            simulation-heavy evaluation, and clear research communication.
-          </p>
-        </div>
-
-        <div class="toolkit-console reveal">
-          <div class="toolkit-orbit" aria-hidden="true">
-            <svg class="toolkit-radar" viewBox="0 0 420 420">
-              <defs>
-                <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
-                  <stop offset="0%" stop-color="currentColor" stop-opacity="0.18"></stop>
-                  <stop offset="100%" stop-color="currentColor" stop-opacity="0"></stop>
-                </radialGradient>
-              </defs>
-              <circle class="radar-halo" cx="210" cy="210" r="190"></circle>
-              <circle class="radar-ring" cx="210" cy="210" r="150"></circle>
-              <circle class="radar-ring" cx="210" cy="210" r="96"></circle>
-              <line class="radar-axis" x1="210" y1="42" x2="210" y2="378"></line>
-              <line class="radar-axis" x1="42" y1="210" x2="378" y2="210"></line>
-              <line class="radar-axis diagonal" x1="92" y1="92" x2="328" y2="328"></line>
-              <line class="radar-axis diagonal" x1="328" y1="92" x2="92" y2="328"></line>
-              <path class="radar-sweep" d="M210 210L210 56A154 154 0 0 1 341 129Z"></path>
-              <g class="orbit orbit-one"><circle cx="210" cy="60" r="8"></circle></g>
-              <g class="orbit orbit-two"><circle cx="344" cy="210" r="7"></circle></g>
-              <g class="orbit orbit-three"><circle cx="116" cy="318" r="6"></circle></g>
-              <text x="210" y="214" text-anchor="middle">Research Stack</text>
-            </svg>
-          </div>
-
-          <div class="toolkit-status">
-            <span class="signal-dot" aria-hidden="true"></span>
-            <strong>Active focus:</strong>
-            Bandits, nonconvex optimization, simulations, and regret analysis
-          </div>
-
-          <div class="skills-grid">
-            <article class="toolkit-module" data-skill-module>
-              <div class="module-head">
-                <h3>Programming</h3>
-                <span>01</span>
-              </div>
-              <div class="skill-meter" data-level="88"><span></span></div>
-              <div class="skill-badges">
-                <button class="skill-badge" type="button">Python</button>
-                <button class="skill-badge" type="button">C++</button>
-                <button class="skill-badge" type="button">Java</button>
-              </div>
-            </article>
-
-            <article class="toolkit-module" data-skill-module>
-              <div class="module-head">
-                <h3>Research Expertise</h3>
-                <span>02</span>
-              </div>
-              <div class="skill-meter" data-level="92"><span></span></div>
-              <div class="skill-badges">
-                <button class="skill-badge" type="button">Bandits</button>
-                <button class="skill-badge" type="button">Regret Analysis</button>
-                <button class="skill-badge" type="button">Algorithm Design</button>
-              </div>
-            </article>
-
-            <article class="toolkit-module" data-skill-module>
-              <div class="module-head">
-                <h3>Systems and Writing</h3>
-                <span>03</span>
-              </div>
-              <div class="skill-meter" data-level="80"><span></span></div>
-              <div class="skill-badges">
-                <button class="skill-badge" type="button">Linux</button>
-                <button class="skill-badge" type="button">LaTeX</button>
-                <button class="skill-badge" type="button">Docker</button>
-                <button class="skill-badge" type="button">AWS</button>
-              </div>
-            </article>
-          </div>
-
-          <div class="toolkit-footer" aria-label="Languages">
-            <span>English</span>
-            <span>Hindi</span>
-            <span>Punjabi</span>
-            <span>Reproducible experiments</span>
-            <span>Theorem notes</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!--
-      SECTION: Teaching Assistant Timeline
-      Purpose: Timeline of TA roles, instructors, subjects, and responsibilities.
-      Update: Replace course names, instructor names, semesters, and duties.
-      Add entries: Copy one .timeline-item and update data-step in sequence.
-    -->
-    <section class="section teaching-section timeline-section" id="teaching">
-      <div class="shell">
-        <div class="section-heading reveal">
-          <p class="section-kicker">Teaching Assistant Timeline</p>
-          <h2>Teaching, learning, and mentorship.</h2>
-          <p>
-            My teaching assistant work at IIT Ropar has centered on programming,
-            mathematical foundations for AI, and data structures.
-          </p>
-        </div>
-
-        <div class="journey-timeline" aria-label="Teaching assistant timeline">
-          <article class="timeline-item reveal" data-step="TA1">
-            <time>Semester 1 &middot; Summer 2025</time>
-            <h3>GE 103: Introduction to Programming</h3>
-            <p><strong>Instructors:</strong> Dr. Shweta Jain and Dr. Shashi Shekhar Jha. Mentored students in C programming, problem solving, and debugging.</p>
-          </article>
-          <article class="timeline-item reveal" data-step="TA2">
-            <time>Semester 2 &middot; Winter 2025</time>
-            <h3>AI111: Mathematical Foundations of AI</h3>
-            <p><strong>Instructors:</strong> Dr. Puneet Kumar and Dr. Shweta Jain. Guided students through mathematical concepts underpinning artificial intelligence.</p>
-          </article>
-          <article class="timeline-item reveal" data-step="TA3">
-            <time>Semester 3 &middot; Summer 2026</time>
-            <h3>CS203: Data Structures</h3>
-            <p><strong>Instructors:</strong> Dr. Shweta Jain and Dr. Swapnil Dhalmal. Supported implementation, debugging, and complexity-aware problem solving.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!--
-      SECTION: Collaborators
-      Purpose: Faculty, industry, student, and research-group collaborators.
-      Update: Replace names, affiliations, positions, topics, and website links.
-      Add entries: Copy .collaborator-card into the correct category group.
-    -->
-    <section class="section collaborators-section" id="collaborators">
-      <div class="shell">
-        <div class="section-heading reveal">
-          <p class="section-kicker">Collaborators</p>
-          <h2>People shaping the research.</h2>
-          <p>Research is a shared practice. This section highlights current supervision and coauthored work from my resume.</p>
-        </div>
-
-        <div class="collaborator-category reveal">
-          <h3>Faculty Collaborators</h3>
-          <div class="collaborator-grid">
-            <article class="collaborator-card">
-              <img src="assets/placeholders/collaborator-placeholder.svg" alt="Faculty collaborator icon" loading="lazy">
-              <div>
-                <h4>Dr. Shweta Jain</h4>
-                <p>Advisor and research supervisor, IIT Ropar</p>
-                <div class="collaborator-links">
-                  <a href="https://sites.google.com/site/shwetajainiisc/home" target="_blank" rel="noreferrer">View profile</a>
-                  <button type="button" data-shared-papers-open="shweta">Shared papers</button>
-                </div>
-              </div>
-            </article>
-            <article class="collaborator-card">
-              <img src="assets/placeholders/collaborator-placeholder.svg" alt="Faculty collaborator icon" loading="lazy">
-              <div>
-                <h4>Vaneet Aggarwal</h4>
-                <p>Publication coauthor</p>
-                <div class="collaborator-links">
-                  <a href="https://www.cs.purdue.edu/people/faculty/vaneet.html" target="_blank" rel="noreferrer">View profile</a>
-                  <button type="button" data-shared-papers-open="faculty">Shared papers</button>
-                </div>
-              </div>
-            </article>
-            <article class="collaborator-card">
-              <img src="assets/placeholders/collaborator-placeholder.svg" alt="Faculty collaborator icon" loading="lazy">
-              <div>
-                <h4>Ganesh Ghalme</h4>
-                <p>Publication coauthor</p>
-                <div class="collaborator-links">
-                  <a href="https://www.iith.ac.in/ai/ganeshghalme/" target="_blank" rel="noreferrer">View profile</a>
-                  <button type="button" data-shared-papers-open="faculty">Shared papers</button>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="collaborator-category reveal">
-          <h3>Student Collaborators</h3>
-          <div class="collaborator-grid">
-            <article class="collaborator-card">
-              <img src="assets/placeholders/collaborator-placeholder.svg" alt="Student collaborator icon" loading="lazy">
-              <div>
-                <h4>Satvik Shrivastava</h4>
-                <p>B.Tech student at IIT Ropar, 2022-2026</p>
-                <div class="collaborator-links"><button type="button" data-shared-papers-open="student">Shared paper</button></div>
-              </div>
-            </article>
-            <article class="collaborator-card">
-              <img src="assets/placeholders/collaborator-placeholder.svg" alt="Student collaborator icon" loading="lazy">
-              <div>
-                <h4>Ashish Gupta</h4>
-                <p>B.Tech student at IIT Ropar, 2022-2026</p>
-                <div class="collaborator-links"><button type="button" data-shared-papers-open="student">Shared paper</button></div>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="collaborator-category reveal">
-          <h3>Research Groups</h3>
-          <div class="group-grid">
-            <a class="group-card" href="https://cse.iitrpr.ac.in/" target="_blank" rel="noreferrer">
-              <h4>Department of Computer Science and Engineering</h4>
-              <p>Indian Institute of Technology Ropar. Home department for my doctoral research in algorithms, optimization, and sequential decision-making.</p>
-              <span>Visit CSE IIT Ropar</span>
-            </a>
-            <a class="group-card" href="https://gtmliitrpr.github.io/" target="_blank" rel="noreferrer">
-              <h4>Game Theory and Machine Learning Lab</h4>
-              <p>GTML Lab at IIT Ropar, led by Dr. Shweta Jain, works at the intersection of game theory, machine learning, and real-world decision-making.</p>
-              <span>Visit GTML Lab</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!--
-      SECTION: Gallery Preview
-      Purpose: Keep the homepage focused while linking to the full dedicated gallery page.
-      Update: Replace preview image/captions or remove this section if you want Gallery only in the header.
-      Add entries: Keep this compact; the full categorized gallery lives in gallery.html.
-    -->
-    <section class="section gallery-preview-section" id="life">
-      <div class="shell">
-        <div class="gallery-preview-card reveal">
-          <div class="gallery-preview-copy">
-            <p class="section-kicker">Gallery</p>
-            <h2>Research life beyond the papers.</h2>
-            <p>
-              The gallery adds a more visual layer to the academic profile:
-              workspace snapshots, travel photos, and moments beyond the desk.
-            </p>
-            <a class="button primary" href="gallery.html">Open Gallery</a>
-          </div>
-          <div class="gallery-preview-stack">
-            <figure>
-              <img class="theme-photo theme-photo-light" src="assets/conferences/neurips-sydney/IMG_3438.JPG" alt="Sydney Harbour Bridge across the water during the day" loading="lazy">
-              <img class="theme-photo theme-photo-dark" src="assets/conferences/neurips-sydney/IMG_3500.JPG" alt="Sydney Harbour Bridge illuminated at night" loading="lazy">
-            </figure>
-            <span>Conferences</span>
-            <span>Research</span>
-            <span>Travel</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!--
-      SECTION: Contact
-      Purpose: Static contact details for GitHub Pages or any other static host.
-      Update: Replace lab address, email, and profile links. No phone number is included.
-      Add entries: Copy one .contact-card for more professional profiles or office details.
-    -->
     <section class="section contact-section" id="contact">
-      <div class="shell contact-layout">
-        <div class="contact-copy reveal">
-          <p class="section-kicker">Contact</p>
-          <h2>Collaborate on research.</h2>
-          <p>
-            I welcome conversations about bandits, online learning, nonconvex
-            optimization, teaching, and future research collaborations.
-          </p>
-          <button class="button secondary copy-email" type="button" data-copy-email>Copy Email</button>
-        </div>
-
-        <div class="contact-card-grid reveal" aria-label="Contact details">
-          <article class="contact-card">
-            <span>Email</span>
-            <h3>Academic Email</h3>
-            <a href="mailto:mudit.25csz0001@iitrpr.ac.in" data-email>Email me at IIT Ropar</a>
-            <a href="mailto:mudit.sharma.ldh@gmail.com">Personal email</a>
-          </article>
-          <article class="contact-card">
-            <span>Lab Address</span>
-            <h3>Department of CSE</h3>
-            <p>Indian Institute of Technology Ropar, Punjab, India</p>
-          </article>
-          <article class="contact-card">
-            <span>Professional</span>
-            <h3>LinkedIn</h3>
-            <a href="https://www.linkedin.com/in/mudit-sharma-komu290220/">Open LinkedIn</a>
-          </article>
-          <article class="contact-card">
-            <span>Code</span>
-            <h3>GitHub</h3>
-            <a href="https://github.com/Mudit-Sharma-30">Open GitHub</a>
-          </article>
-          <article class="contact-card">
-            <span>Research Profiles</span>
-            <h3>Scholar / ORCID</h3>
-            <div class="contact-mini-links">
-              <a href="https://scholar.google.com/citations?user=CRTiGR0AAAAJ&hl=en">Google Scholar</a>
-              <a href="https://orcid.org/0009-0006-1552-3009">ORCID</a>
-            </div>
-          </article>
-          <article class="contact-card">
-            <span>Best For</span>
-            <h3>Research conversations</h3>
-            <p>Bandits, online learning, preference feedback, nonconvex optimization, and collaboration ideas.</p>
-          </article>
+      <div class="shell">
+        <div class="section-heading"><h2>Contact</h2></div>
+        <div class="contact-brief-grid">
+          <div>
+            <h3>Research correspondence</h3>
+            <p><a href="mailto:mudit.25csz0001@iitrpr.ac.in" data-email>Email me at IIT Ropar</a><br><a href="mailto:mudit.sharma.ldh@gmail.com">Personal email</a></p>
+            <button class="button secondary copy-email" type="button" data-copy-email>Copy Email</button>
+          </div>
+          <div>
+            <h3>Affiliation</h3>
+            <p><a href="https://cse.iitrpr.ac.in/">Department of CSE</a><br>Indian Institute of Technology Ropar<br>Punjab, India</p>
+            <div class="resource-links"><a href="https://www.linkedin.com/in/mudit-sharma-komu290220/">LinkedIn</a><a href="https://github.com/Mudit-Sharma-30">GitHub</a><a href="https://scholar.google.com/citations?user=CRTiGR0AAAAJ&amp;hl=en">Scholar</a><a href="https://orcid.org/0009-0006-1552-3009">ORCID</a></div>
+          </div>
         </div>
       </div>
     </section>
@@ -781,35 +313,30 @@
 
   <dialog class="shared-papers-dialog" data-shared-papers-dialog="shweta" aria-labelledby="shweta-shared-papers-title">
     <div class="dialog-heading">
-      <div><p class="section-kicker">With Dr. Shweta Jain</p><h2 id="shweta-shared-papers-title">Shared papers</h2></div>
-      <button class="dialog-close" type="button" data-shared-papers-close aria-label="Close shared papers">&times;</button>
+      <div><p class="section-kicker">With Dr. Shweta Jain</p><h2 id="shweta-shared-papers-title">Shared publications</h2></div>
+      <button class="dialog-close" type="button" data-shared-papers-close aria-label="Close shared publications">&times;</button>
     </div>
     <article>
       <span class="status-pill">Accepted</span>
       <h3><a href="https://arxiv.org/abs/2604.00523" target="_blank" rel="noopener noreferrer">Lipschitz Dueling Bandits over Continuous Action Spaces</a></h3>
-      <p>NeurIPS 2026 &middot; To appear</p>
+      <p>NeurIPS 2026 &middot; Proceedings paper, to appear. CORE Rank: A*.</p>
     </article>
     <article>
       <span class="status-pill">Accepted</span>
       <h3>Comparator-Path Dynamic Regret for Adversarial Lipschitz Bandits with Two-Query Feedback</h3>
       <p>AAMAS 2027 &middot; Proceedings paper, to appear. CORE Rank: A.</p>
-    </article>
-    <article>
-      <span class="status-pill">Working Paper</span>
-      <h3>Fairness-Aware Dueling Bandit</h3>
-      <p>Satvik Shrivastava, Ashish Gupta, Mudit Sharma, and Shweta Jain.</p>
     </article>
   </dialog>
 
   <dialog class="shared-papers-dialog" data-shared-papers-dialog="faculty" aria-labelledby="faculty-shared-papers-title">
     <div class="dialog-heading">
-      <div><p class="section-kicker">Coauthored Research</p><h2 id="faculty-shared-papers-title">Shared papers</h2></div>
-      <button class="dialog-close" type="button" data-shared-papers-close aria-label="Close shared papers">&times;</button>
+      <div><p class="section-kicker">Coauthored Research</p><h2 id="faculty-shared-papers-title">Shared publications</h2></div>
+      <button class="dialog-close" type="button" data-shared-papers-close aria-label="Close shared publications">&times;</button>
     </div>
     <article>
       <span class="status-pill">Accepted</span>
       <h3><a href="https://arxiv.org/abs/2604.00523" target="_blank" rel="noopener noreferrer">Lipschitz Dueling Bandits over Continuous Action Spaces</a></h3>
-      <p>NeurIPS 2026 &middot; To appear</p>
+      <p>NeurIPS 2026 &middot; Proceedings paper, to appear. CORE Rank: A*.</p>
     </article>
     <article>
       <span class="status-pill">Accepted</span>
@@ -818,25 +345,12 @@
     </article>
   </dialog>
 
-  <dialog class="shared-papers-dialog" data-shared-papers-dialog="student" aria-labelledby="student-shared-papers-title">
-    <div class="dialog-heading">
-      <div><p class="section-kicker">Student Collaboration</p><h2 id="student-shared-papers-title">Shared paper</h2></div>
-      <button class="dialog-close" type="button" data-shared-papers-close aria-label="Close shared paper">&times;</button>
-    </div>
-    <article>
-      <span class="status-pill">Working Paper</span>
-      <h3>Fairness-Aware Dueling Bandit</h3>
-      <p>Satvik Shrivastava, Ashish Gupta, Mudit Sharma, and Shweta Jain.</p>
-    </article>
-  </dialog>
-
   <footer class="site-footer">
     <div class="shell footer-layout">
-      <p>&copy; <span data-year></span> Mudit Sharma. Last updated September 2026.</p>
+      <p>&copy; <span data-year></span> Mudit Sharma</p>
       <a href="#top">Back to top</a>
     </div>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>

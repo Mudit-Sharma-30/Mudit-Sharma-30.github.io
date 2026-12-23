@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="professional-light.css">
 </head>
 <body class="cv-page">
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
   <header class="site-header" data-header>
     <nav class="nav shell" aria-label="CV navigation">
@@ -28,11 +29,26 @@
           <small>PhD CV</small>
         </span>
       </a>
-      <div class="nav-links cv-nav-links">
-        <a href="index.html">Website</a>
-        <a href="research-interests.html">Research Interest</a>
-        <a href="mab-game.html">MAB Game</a>
-        <a href="gallery.html">Gallery</a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" data-nav-links id="primary-navigation">
+        <a href="index.html#top">Home</a>
+        <a href="index.html#interests">Research</a>
+        <a href="index.html#publications">Publications</a>
+        <a href="news.html">News</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="nav-cv active" href="cv.html" aria-current="page">CV</a>
+        <details class="nav-more">
+          <summary>More</summary>
+          <div class="nav-more-menu">
+            <a href="mab-game.html">MAB Game</a>
+            <a href="gallery.html">Gallery</a>
+          </div>
+        </details>
       </div>
       <button class="theme-toggle" type="button" aria-label="Switch color theme" data-theme-toggle>
         <svg aria-hidden="true" viewBox="0 0 24 24">
@@ -43,7 +59,7 @@
     </nav>
   </header>
 
-  <main class="cv-main shell">
+  <main class="cv-main shell" id="main">
     <section class="cv-hero">
       <p class="section-kicker">Curriculum Vitae</p>
       <h1>Mudit Sharma</h1>
@@ -64,13 +80,15 @@
     </section>
 
     <section class="cv-section">
-      <h2>Profile</h2>
-      <p>
-        PhD researcher in Computer Science and Engineering at IIT Ropar,
-        supervised by Dr. Shweta Jain. My research focuses on optimization and
-        sequential decision-making, particularly multi-armed bandits, dueling
-        bandits, online learning, and nonconvex optimization.
-      </p>
+      <h2>Research Profile</h2>
+      <div>
+        <p>PhD researcher at IIT Ropar, supervised by Dr. Shweta Jain, studying algorithms for sequential decision-making under uncertainty.</p>
+        <ul class="cv-research-list">
+          <li><strong>Bandits and preference learning.</strong> Multi-armed and dueling bandits, exploration, and exploitation.</li>
+          <li><strong>Online learning and regret analysis.</strong> Adaptive algorithms for changing and adversarial environments.</li>
+          <li><strong>Nonconvex optimization.</strong> Learning over continuous action spaces with limited feedback.</li>
+        </ul>
+      </div>
     </section>
 
     <section class="cv-section">
@@ -78,19 +96,14 @@
       <div>
         <div class="cv-entry">
           <strong>Ph.D. in Computer Science and Engineering</strong>
-          <span>Indian Institute of Technology Ropar, Punjab, India | 2025-present | CGPA: 8.47/10</span>
+          <span>Indian Institute of Technology Ropar, Punjab, India | 2025-present</span>
           <p>Advisor: Dr. Shweta Jain.</p>
         </div>
         <div class="cv-entry">
           <strong>Bachelor of Technology in Computer Science and Engineering</strong>
-          <span>Chandigarh University, Punjab, India | 2020-2024 | CGPA: 7.81/10</span>
+          <span>Chandigarh University, Punjab, India | 2020-2024</span>
         </div>
       </div>
-    </section>
-
-    <section class="cv-section">
-      <h2>Area of Research</h2>
-      <p>Online learning, multi-armed bandits, dueling bandits, nonconvex optimization, sequential decision-making, exploration-exploitation, regret analysis, and algorithm design.</p>
     </section>
 
     <section class="cv-section">
@@ -105,39 +118,41 @@
     </section>
 
     <section class="cv-section">
-      <h2>Publications and Working Papers</h2>
+      <h2>Publications</h2>
       <div>
-        <h3 class="cv-publication-heading">Accepted</h3>
         <div class="cv-entry">
           <strong><a class="paper-title-link" href="https://arxiv.org/abs/2604.00523" target="_blank" rel="noopener noreferrer">Lipschitz Dueling Bandits over Continuous Action Spaces</a></strong>
-          <span>Mudit Sharma, Shweta Jain, Vaneet Aggarwal, and Ganesh Ghalme. Accepted at <b class="cv-venue cv-venue-accepted">NeurIPS 2026</b>; to appear. CORE Rank: A*.</span>
+          <span>Mudit Sharma, Shweta Jain, Vaneet Aggarwal, and Ganesh Ghalme. Proceedings of <b>NeurIPS 2026</b>, to appear. CORE Rank: A*.</span>
         </div>
-        <div class="cv-entry"><strong>Comparator-Path Dynamic Regret for Adversarial Lipschitz Bandits with Two-Query Feedback</strong><span>Mudit Sharma, Vaneet Aggarwal, Shweta Jain, and Ganesh Ghalme. Accepted for the proceedings of <b class="cv-venue cv-venue-accepted">AAMAS 2027</b>; to appear. CORE Rank: A.</span></div>
-        <h3 class="cv-publication-heading">Under Review</h3>
-        <p class="cv-publication-empty">No papers currently under review.</p>
-        <h3 class="cv-publication-heading">Under Preparation</h3>
-        <div class="cv-entry"><strong>Fairness-Aware Dueling Bandit</strong><span>Satvik Shrivastava, Ashish Gupta, Mudit Sharma, and Shweta Jain. <b class="cv-paper-status">Working paper.</b></span></div>
-        <div class="cv-entry"><strong>Adversarial Dueling Bandit under Preference Feedback</strong><span><b class="cv-paper-status">Under preparation.</b></span></div>
-        <div class="cv-entry"><strong>Improving Dueling Bandits</strong><span><b class="cv-paper-status">Under preparation.</b></span></div>
-        <div class="cv-entry"><strong>Cake Cutting Only Using Preference Feedback</strong><span><b class="cv-paper-status">Under preparation.</b></span></div>
-        <div class="cv-entry"><strong>Computing Sparse Equilibria Using Dueling Feedback</strong><span><b class="cv-paper-status">Under preparation.</b></span></div>
+        <div class="cv-entry"><strong>Comparator-Path Dynamic Regret for Adversarial Lipschitz Bandits with Two-Query Feedback</strong><span>Mudit Sharma, Vaneet Aggarwal, Shweta Jain, and Ganesh Ghalme. Proceedings of <b>AAMAS 2027</b>, to appear. CORE Rank: A.</span></div>
       </div>
     </section>
 
     <section class="cv-section">
-      <h2>Teaching</h2>
+      <h2>Ongoing Research</h2>
+      <div>
+        <ul class="cv-research-list">
+          <li><strong>Fairness in learning from pairwise preferences.</strong> Investigating how fairness and utility can be balanced under noisy comparative feedback.</li>
+          <li><strong>Improving dueling bandits.</strong> Exploring efficient comparison strategies and tighter regret guarantees, including in changing environments.</li>
+          <li><strong>Finding equilibria using comparison feedback.</strong> Studying whether equilibria with sparse support can be identified through pairwise comparisons.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section cv-teaching">
+      <h2>Teaching Assistant</h2>
       <div>
         <div class="cv-entry">
           <strong>GE 103: Introduction to Programming</strong>
-          <span>Teaching Assistant, IIT Ropar, Semester 1 - Summer 2025. Instructors: Dr. Shweta Jain and Dr. Shashi Shekhar Jha.</span>
+          <span>Semester 1 &middot; Summer 2025 | Dr. Shweta Jain and Dr. Shashi Shekhar Jha</span>
         </div>
         <div class="cv-entry">
           <strong>AI111: Mathematical Foundations of AI</strong>
-          <span>Teaching Assistant, IIT Ropar, Semester 2 - Winter 2025. Instructors: Dr. Puneet Kumar and Dr. Shweta Jain.</span>
+          <span>Semester 2 &middot; Winter 2025 | Dr. Puneet Kumar and Dr. Shweta Jain</span>
         </div>
         <div class="cv-entry">
           <strong>CS203: Data Structures</strong>
-          <span>Teaching Assistant, IIT Ropar, Semester 3 - Summer 2026. Instructors: Dr. Shweta Jain and Dr. Swapnil Dhalmal.</span>
+          <span>Semester 3 &middot; Summer 2026 | Dr. Shweta Jain and Dr. Swapnil Dhalmal</span>
         </div>
       </div>
     </section>
@@ -161,26 +176,13 @@
     </section>
 
     <section class="cv-section">
-      <h2>PhD Coursework</h2>
-      <p>Game Theory, Machine Learning, Mathematical Foundations of Computer Science, and Social Networking.</p>
-    </section>
-
-    <section class="cv-section">
-      <h2>Travel Grants</h2>
-      <div class="cv-entry">
-        <strong>ACM Travel Grant</strong>
-        <span>Received for attending NeurIPS 2026, Sydney, Australia.</span>
-      </div>
-    </section>
-
-    <section class="cv-section">
-      <h2>Technical Skills</h2>
-      <p>
-        Programming: Python, C++, Java. Tools: Linux, LaTeX, Docker, AWS.
-        Research expertise: bandit algorithms, stochastic and nonconvex
-        optimization, sequential decision-making, regret analysis, and algorithm
-        design and analysis.
-      </p>
+      <h2>Skills &amp; Coursework</h2>
+      <ul class="cv-research-list">
+        <li><strong>Programming.</strong> Python, C++, Java.</li>
+        <li><strong>Tools.</strong> Linux, LaTeX, Docker, AWS.</li>
+        <li><strong>Research skills.</strong> Algorithm design and analysis, bandit algorithms, stochastic and nonconvex optimization, regret analysis.</li>
+        <li><strong>PhD coursework.</strong> Game Theory, Machine Learning, Mathematical Foundations of Computer Science, and Social Networking.</li>
+      </ul>
     </section>
 
     <section class="cv-section">
@@ -191,6 +193,10 @@
     <section class="cv-section">
       <h2>Achievements</h2>
       <div>
+        <div class="cv-entry" id="travel-grants">
+          <strong>ACM Travel Grant</strong>
+          <span>28 November 2026 &middot; NeurIPS 2026, Sydney, Australia.</span>
+        </div>
         <div class="cv-entry">
           <strong>Graduate Aptitude Test in Engineering (GATE)</strong>
           <span>Qualified in 2024 and 2025.</span>
@@ -198,7 +204,7 @@
       </div>
     </section>
     <!-- GitHub supplies the latest repository push date. This date is an offline fallback. -->
-    <p class="cv-last-updated">Last updated: <time data-github-push-date="Mudit-Sharma-30/My-Website" datetime="2026-12-20">20 December 2026</time>.</p>
+    <p class="cv-last-updated">Last updated: <time data-github-push-date="Mudit-Sharma-30/My-Website" datetime="2026-12-23">23 December 2026</time>.</p>
   </main>
 
   <script src="script.js"></script>

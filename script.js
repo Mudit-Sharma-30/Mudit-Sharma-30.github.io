@@ -1,9 +1,7 @@
 /*
   Site interactions for the personal website.
   Update notes:
-  - Future sections are enabled in the enabledFutureSections list below.
-  - Publication and gallery filters depend on data-* attributes in index.html.
-  - Counters use data-count values in the impact dashboard.
+  Gallery filters depend on the data attributes in gallery.html.
 */
 
 const html = document.documentElement;
@@ -72,8 +70,7 @@ preferredDark.addEventListener("change", () => {
 });
 
 themeToggle?.addEventListener("click", () => {
-  const current = localStorage.getItem("theme") || "auto";
-  const next = current === "dark" ? "light" : "dark";
+  const next = html.dataset.theme === "dark" ? "light" : "dark";
   setTheme(next);
 });
 
@@ -126,9 +123,11 @@ const syncParallax = () => {
   parallaxTarget.style.setProperty("--parallax-y", `${offset}px`);
 };
 
-const localNavItems = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'))
+const localNavItems = Array.from(document.querySelectorAll('.home-page .nav-links > a'))
   .map((link) => {
-    const section = document.getElementById(link.getAttribute("href").slice(1));
+    const href = link.getAttribute("href");
+    const id = href === "news.html" ? "recent-news" : href.startsWith("#") ? href.slice(1) : null;
+    const section = id && document.getElementById(id);
     return section ? { link, section } : null;
   })
   .filter(Boolean);
@@ -148,6 +147,11 @@ const syncActiveNav = () => {
       activeItem = item;
     }
   });
+  const ongoing = document.getElementById("ongoing-research");
+  const ongoingRect = ongoing?.getBoundingClientRect();
+  if (ongoingRect && ongoingRect.top <= activationLine && ongoingRect.bottom > 96) {
+    activeItem = localNavItems.find((item) => item.section.id === "interests");
+  }
 
   localNavItems.forEach((item) => {
     const isActive = Boolean(activeItem && item === activeItem);
@@ -172,9 +176,18 @@ window.addEventListener("scroll", () => {
   syncActiveNav();
 }, { passive: true });
 
+const closeNavigation = () => {
+  navLinks?.classList.remove("open");
+  document.body.classList.remove("nav-open");
+  navMoreMenus.forEach((menu) => menu.removeAttribute("open"));
+  navToggle?.setAttribute("aria-expanded", "false");
+  navToggle?.setAttribute("aria-label", "Open navigation");
+};
+
 window.addEventListener("resize", () => {
   syncScrollProgress();
   syncActiveNav();
+  if (window.innerWidth > 1080) closeNavigation();
 });
 
 navToggle?.addEventListener("click", () => {
@@ -185,12 +198,13 @@ navToggle?.addEventListener("click", () => {
 });
 
 navLinks?.addEventListener("click", (event) => {
-  if (event.target instanceof HTMLAnchorElement) {
-    navLinks.classList.remove("open");
-    document.body.classList.remove("nav-open");
-    navMoreMenus.forEach((menu) => menu.removeAttribute("open"));
-    navToggle?.setAttribute("aria-expanded", "false");
-    navToggle?.setAttribute("aria-label", "Open navigation");
+  if (event.target instanceof Element && event.target.closest("a")) closeNavigation();
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && navLinks?.classList.contains("open")) {
+    closeNavigation();
+    navToggle?.focus();
   }
 });
 
@@ -323,28 +337,6 @@ if (typingElement && !prefersReducedMotion) {
 } else if (typingElement) {
   typingElement.textContent = (typingElement.dataset.phrases || "").split("|")[0] || "";
 }
-
-const publicationButtons = document.querySelectorAll("[data-publication-filter]");
-const publications = document.querySelectorAll(".publication[data-status]");
-let activePublicationStatus = "accepted";
-
-const applyPublicationFilters = () => {
-  publications.forEach((publication) => {
-    const matchesStatus = activePublicationStatus === "all" || publication.dataset.status === activePublicationStatus;
-    publication.classList.toggle("is-hidden", !matchesStatus);
-  });
-};
-
-applyPublicationFilters();
-
-publicationButtons.forEach((button) => {
-  button.addEventListener("click", () => {
-    activePublicationStatus = button.dataset.publicationFilter || "all";
-    publicationButtons.forEach((item) => item.classList.remove("active"));
-    button.classList.add("active");
-    applyPublicationFilters();
-  });
-});
 
 const galleryButtons = document.querySelectorAll("[data-gallery-filter]");
 const galleryItems = document.querySelectorAll("[data-gallery]");
@@ -797,26 +789,8 @@ if (githubPushDate) {
     });
 }
 
-const sections = [...document.querySelectorAll("main section[id]")];
-const navAnchors = [...document.querySelectorAll(".nav-links a")];
-
-const activeNavObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (!entry.isIntersecting) {
-      return;
-    }
-
-    const id = entry.target.getAttribute("id");
-    navAnchors.forEach((anchor) => {
-      anchor.classList.toggle("active", anchor.getAttribute("href") === `#${id}`);
-    });
-  });
-}, { threshold: 0.32 });
-
-sections.forEach((section) => activeNavObserver.observe(section));
-
 copyEmailButton?.addEventListener("click", async () => {
-  const email = emailLink?.textContent?.trim();
+  const email = emailLink?.getAttribute("href")?.replace(/^mailto:/, "");
 
   if (!email) {
     return;
