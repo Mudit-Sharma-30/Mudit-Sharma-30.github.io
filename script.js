@@ -363,7 +363,44 @@ const galleryLightbox = document.querySelector("[data-gallery-lightbox]");
 const galleryLightboxImage = document.querySelector("[data-gallery-lightbox-image]");
 const galleryLightboxClose = document.querySelector("[data-gallery-lightbox-close]");
 
-document.querySelectorAll(".gallery-item img").forEach((galleryImage) => {
+const galleryLightboxCaption = document.querySelector("[data-gallery-lightbox-caption]");
+const galleryImages = [...document.querySelectorAll(".gallery-item img")];
+let currentGalleryImage = null;
+
+const showGalleryImage = (image) => {
+  if (!(galleryLightboxImage instanceof HTMLImageElement)) {
+    return;
+  }
+
+  currentGalleryImage = image;
+  galleryLightboxImage.src = image.dataset.full || image.currentSrc || image.src;
+  galleryLightboxImage.alt = image.alt;
+
+  if (galleryLightboxCaption) {
+    galleryLightboxCaption.textContent = image.alt;
+  }
+};
+
+// Step through the images that the active filter leaves visible.
+const stepGalleryImage = (step) => {
+  const visible = galleryImages.filter((image) => !image.closest(".is-hidden"));
+  const index = visible.indexOf(currentGalleryImage);
+
+  if (index >= 0) {
+    showGalleryImage(visible[(index + step + visible.length) % visible.length]);
+  }
+};
+
+document.querySelectorAll("[data-gallery-lightbox-step]").forEach((button) => {
+  button.addEventListener("click", () => stepGalleryImage(Number(button.dataset.galleryLightboxStep)));
+});
+
+galleryLightbox?.addEventListener("keydown", (event) => {
+  if (event.key === "ArrowLeft") stepGalleryImage(-1);
+  if (event.key === "ArrowRight") stepGalleryImage(1);
+});
+
+galleryImages.forEach((galleryImage) => {
   const galleryItem = galleryImage.closest(".gallery-item");
 
   if (!galleryItem || !(galleryLightbox instanceof HTMLDialogElement)) {
@@ -375,13 +412,7 @@ document.querySelectorAll(".gallery-item img").forEach((galleryImage) => {
   galleryItem.setAttribute("aria-label", `Enlarge ${galleryImage.alt || "gallery image"}`);
 
   const openGalleryImage = () => {
-    if (!(galleryLightboxImage instanceof HTMLImageElement)) {
-      return;
-    }
-
-    galleryLightboxImage.src = galleryImage.currentSrc || galleryImage.src;
-    galleryLightboxImage.alt = galleryImage.alt;
-
+    showGalleryImage(galleryImage);
     galleryLightbox.showModal();
   };
 

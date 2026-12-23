@@ -13,6 +13,8 @@ This is a static academic/professional website for Mudit Sharma.
 - `future-profile.html`: mirror/reference copy of the current full-profile homepage.
 - `styles.css`: shared responsive layout and page styling.
 - `professional-light.css`: shared light/dark academic layout, including homepage and news styles.
+- `assets/web/`: web-sized WebP photos used by the pages (`-thumb` for the gallery grid, `-large` for the lightbox), plus the social preview image. Originals stay in their own folders.
+- `favicon.svg`: browser tab icon.
 - `script.js`: theme switching, mobile navigation, gallery filters and lightbox, collaborator dialogs, copy-email behavior, and the MAB game.
 
 ## Update Later
@@ -24,7 +26,7 @@ This is a static academic/professional website for Mudit Sharma.
 - Keep accepted publications in the homepage and printable CV publication lists. Describe ongoing research as questions or directions.
 - Add more detailed research notes and active directions in `research-interests.html`.
 - Tune the hidden reward probabilities and game copy in `script.js` and `mab-game.html`.
-- Add more real photos with descriptive alt text in `gallery.html`.
+- Add more real photos with descriptive alt text in `gallery.html`. Export a small copy (about 800px wide) for `src` and a larger one (about 1800px) for `data-full`.
 
 ## Current Structure
 
@@ -37,6 +39,7 @@ The homepage order is:
 5. Ongoing Research
 6. About & Teaching
 7. Contact
+8. Research quote
 
 The navigation links to Home, Research, Publications, News, About, Contact, and CV. The MAB game and gallery are available under More.
 

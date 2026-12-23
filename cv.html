@@ -11,8 +11,24 @@
   <meta property="og:description" content="Research, publications, teaching, education, and technical experience of Mudit Sharma at IIT Ropar.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://mudit-sharma-30.github.io/cv.html">
-  <meta property="og:image" content="https://mudit-sharma-30.github.io/assets/profile/person-playing-3d-video-games-device.jpg">
+  <meta property="og:image" content="https://mudit-sharma-30.github.io/assets/web/social-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <title>CV | Mudit Sharma</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    // Resolve the theme before first paint so the page never flashes unstyled.
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem("theme"); } catch (error) {}
+      if (theme !== "light" && theme !== "dark") {
+        theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="minimal.css">
   <link rel="stylesheet" href="contrast-fixes.css">
@@ -206,6 +222,13 @@
     <!-- GitHub supplies the latest repository push date. This date is an offline fallback. -->
     <p class="cv-last-updated">Last updated: <time data-github-push-date="Mudit-Sharma-30/My-Website" datetime="2026-12-23">23 December 2026</time>.</p>
   </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <p>&copy; <span data-year></span> Mudit Sharma</p>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>

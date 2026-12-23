@@ -11,9 +11,24 @@
   <meta property="og:description" content="Selected moments from research life, conferences, travel, and personal interests.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mudit-sharma-30.github.io/gallery.html">
-  <meta property="og:image" content="https://mudit-sharma-30.github.io/assets/research/research-workspace.png">
+  <meta property="og:image" content="https://mudit-sharma-30.github.io/assets/web/social-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Gallery | Mudit Sharma</title>
-  <link rel="preload" href="assets/research/research-workspace.png" as="image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    // Resolve the theme before first paint so the page never flashes unstyled.
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem("theme"); } catch (error) {}
+      if (theme !== "light" && theme !== "dark") {
+        theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="minimal.css">
   <link rel="stylesheet" href="contrast-fixes.css">
@@ -70,7 +85,7 @@
       Purpose: Keep visual/personal material on its own page so the homepage remains focused.
       Update: Replace placeholder tiles with real photos and descriptive alt text.
       Add entries: Copy one .gallery-item. Use space-separated categories in
-      data-gallery (neurips, hobbies, mates, photography, lab, research).
+      data-gallery (neurips, hobbies, mates, photography, lab). Put a small image in src and a larger one in data-full.
       A photo can belong to several categories without duplicating the file.
     -->
     <section class="gallery-hero" id="top" aria-label="Gallery introduction">
@@ -79,55 +94,42 @@
         <div class="reveal">
           <p class="eyebrow">Gallery</p>
           <h1>Life beyond the desk.</h1>
-          <p>Research, travel, campus, and the moments between.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#gallery">Browse Gallery</a>
-            <a class="button secondary" href="index.html">Back Home</a>
-          </div>
+          <p>From NeurIPS in Sydney to basketball courts, friends, and photography.</p>
         </div>
       </div>
     </section>
 
-    <section class="section gallery-section" id="gallery">
+    <section class="section gallery-section" id="gallery" aria-label="Photos">
       <div class="shell">
-        <div class="section-heading reveal">
-          <p class="section-kicker">Categories</p>
-          <h2>Moments and memories.</h2>
-          <p>From NeurIPS in Sydney to basketball courts, friends, and photography.</p>
-        </div>
-
         <div class="filter-bar reveal" role="group" aria-label="Gallery filters">
           <button class="filter-button active" type="button" data-gallery-filter="all" aria-pressed="true">All</button>
           <button class="filter-button" type="button" data-gallery-filter="neurips">NeurIPS Sydney 2026</button>
           <button class="filter-button" type="button" data-gallery-filter="hobbies">Hobbies</button>
           <button class="filter-button" type="button" data-gallery-filter="mates">Mates</button>
           <button class="filter-button" type="button" data-gallery-filter="photography">Photography</button>
-          <button class="filter-button" type="button" data-gallery-filter="research">Research Activities</button>
           <button class="filter-button" type="button" data-gallery-filter="lab">Lab Events</button>
         </div>
 
         <div class="gallery-grid gallery-page-grid">
-          <figure class="gallery-item reveal" data-gallery="neurips"><img src="assets/conferences/neurips-sydney/IMG_0191.JPG" alt="NeurIPS 2026 welcome display in Sydney" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_3438.JPG" alt="Sydney Harbour Bridge across the water" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_0007.JPG" alt="Sydney coastal promenade at dusk" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_0019.JPG" alt="Ocean waves beneath a twilight sky" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_3015.JPG" alt="Christmas decorations in Sydney" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_3500.JPG" alt="Sydney Harbour Bridge illuminated at night" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_3530.JPG" alt="Historic building illuminated in festive colors" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_4246.JPG" alt="Boats against the Sydney skyline at sunset" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_4258.JPG" alt="Sydney Opera House and city lights at night" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/conferences/neurips-sydney/IMG_4482.JPG" alt="Rocky cliffs and greenery during the Sydney trip" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="research">
-          </figure>
-          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/lab/IMG-20240920-WA0056.jpg" alt="GTML Lab event at IIT Ropar" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/lab/IMG-20250308-WA0015.jpg" alt="Research group gathering at IIT Ropar" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/lab/IMG-20250411-WA0018.jpg" alt="Lab activity with colleagues" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/lab/IMG-20250411-WA0088.jpg" alt="IIT Ropar lab event" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/lab/IMG-20260206-WA0023.jpg" alt="Recent GTML Lab gathering" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="photography"><img src="assets/Photography/PXL_20241218_173350452.jpg" alt="Sunset over campus buildings" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="mates"><img src="assets/sports/20251219_161358.jpg" alt="Friends at Mahabalipuram" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="hobbies"><img src="assets/sports/IMG_2164.JPG" alt="Playing basketball outdoors" loading="lazy"></figure>
-          <figure class="gallery-item reveal" data-gallery="hobbies mates"><img src="assets/sports/IMG_2180~2.jpg" alt="Basketball with teammates" loading="lazy"></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips"><img src="assets/web/img_0191-thumb.webp" data-full="assets/web/img_0191-large.webp" alt="NeurIPS 2026 welcome display in Sydney" width="800" height="600" loading="lazy" decoding="async"><figcaption>NeurIPS 2026 welcome display in Sydney</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/web/img_3438-thumb.webp" data-full="assets/web/img_3438-large.webp" alt="Sydney Harbour Bridge across the water" width="800" height="600" loading="lazy" decoding="async"><figcaption>Sydney Harbour Bridge across the water</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/web/img_0007-thumb.webp" data-full="assets/web/img_0007-large.webp" alt="Sydney coastal promenade at dusk" width="800" height="1067" loading="lazy" decoding="async"><figcaption>Sydney coastal promenade at dusk</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/web/img_0019-thumb.webp" data-full="assets/web/img_0019-large.webp" alt="Ocean waves beneath a twilight sky" width="800" height="1067" loading="lazy" decoding="async"><figcaption>Ocean waves beneath a twilight sky</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/web/img_3015-thumb.webp" data-full="assets/web/img_3015-large.webp" alt="Christmas decorations in Sydney" width="800" height="1067" loading="lazy" decoding="async"><figcaption>Christmas decorations in Sydney</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/web/img_3500-thumb.webp" data-full="assets/web/img_3500-large.webp" alt="Sydney Harbour Bridge illuminated at night" width="800" height="600" loading="lazy" decoding="async"><figcaption>Sydney Harbour Bridge illuminated at night</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/web/img_3530-thumb.webp" data-full="assets/web/img_3530-large.webp" alt="Historic building illuminated in festive colors" width="800" height="1067" loading="lazy" decoding="async"><figcaption>Historic building illuminated in festive colors</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/web/img_4246-thumb.webp" data-full="assets/web/img_4246-large.webp" alt="Boats against the Sydney skyline at sunset" width="800" height="600" loading="lazy" decoding="async"><figcaption>Boats against the Sydney skyline at sunset</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/web/img_4258-thumb.webp" data-full="assets/web/img_4258-large.webp" alt="Sydney Opera House and city lights at night" width="800" height="1067" loading="lazy" decoding="async"><figcaption>Sydney Opera House and city lights at night</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="neurips photography"><img src="assets/web/img_4482-thumb.webp" data-full="assets/web/img_4482-large.webp" alt="Rocky cliffs and greenery during the Sydney trip" width="800" height="1422" loading="lazy" decoding="async"><figcaption>Rocky cliffs and greenery during the Sydney trip</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/web/img-20240920-wa0056-thumb.webp" data-full="assets/web/img-20240920-wa0056-large.webp" alt="GTML Lab event at IIT Ropar" width="800" height="600" loading="lazy" decoding="async"><figcaption>GTML Lab event at IIT Ropar</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/web/img-20250308-wa0015-thumb.webp" data-full="assets/web/img-20250308-wa0015-large.webp" alt="Research group gathering at IIT Ropar" width="800" height="1067" loading="lazy" decoding="async"><figcaption>Research group gathering at IIT Ropar</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/web/img-20250411-wa0018-thumb.webp" data-full="assets/web/img-20250411-wa0018-large.webp" alt="Lab activity with colleagues" width="800" height="450" loading="lazy" decoding="async"><figcaption>Lab activity with colleagues</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/web/img-20250411-wa0088-thumb.webp" data-full="assets/web/img-20250411-wa0088-large.webp" alt="IIT Ropar lab event" width="800" height="450" loading="lazy" decoding="async"><figcaption>IIT Ropar lab event</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="lab mates"><img src="assets/web/img-20260206-wa0023-thumb.webp" data-full="assets/web/img-20260206-wa0023-large.webp" alt="Recent GTML Lab gathering" width="800" height="450" loading="lazy" decoding="async"><figcaption>Recent GTML Lab gathering</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="photography"><img src="assets/web/pxl_20241218_173350452-thumb.webp" data-full="assets/web/pxl_20241218_173350452-large.webp" alt="Sunset over campus buildings" width="800" height="450" loading="lazy" decoding="async"><figcaption>Sunset over campus buildings</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="mates"><img src="assets/web/20251219_161358-thumb.webp" data-full="assets/web/20251219_161358-large.webp" alt="Friends at Mahabalipuram" width="800" height="600" loading="lazy" decoding="async"><figcaption>Friends at Mahabalipuram</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="hobbies"><img src="assets/web/img_2164-thumb.webp" data-full="assets/web/img_2164-large.webp" alt="Playing basketball outdoors" width="800" height="1067" loading="lazy" decoding="async"><figcaption>Playing basketball outdoors</figcaption></figure>
+          <figure class="gallery-item reveal" data-gallery="hobbies mates"><img src="assets/web/img_2180-2-thumb.webp" data-full="assets/web/img_2180-2-large.webp" alt="Basketball with teammates" width="800" height="1067" loading="lazy" decoding="async"><figcaption>Basketball with teammates</figcaption></figure>
         </div>
       </div>
     </section>
@@ -135,8 +137,11 @@
 
   <dialog class="gallery-lightbox" data-gallery-lightbox aria-label="Expanded gallery image">
     <button class="gallery-lightbox-close" type="button" data-gallery-lightbox-close aria-label="Close expanded image">&times;</button>
+    <button class="gallery-lightbox-nav is-previous" type="button" data-gallery-lightbox-step="-1" aria-label="Previous image">&#8249;</button>
+    <button class="gallery-lightbox-nav is-next" type="button" data-gallery-lightbox-step="1" aria-label="Next image">&#8250;</button>
     <figure>
       <img src="" alt="" data-gallery-lightbox-image>
+      <figcaption data-gallery-lightbox-caption></figcaption>
     </figure>
   </dialog>
 
