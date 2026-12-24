@@ -685,6 +685,7 @@ document.querySelectorAll("[data-mab-game]").forEach((game) => {
       const average = count ? rewards[index] / count : 0;
 
       button.classList.toggle("is-best-guess", guess === index);
+      button.style.setProperty("--estimate", average.toFixed(3));
       button.disabled = round >= maxRounds;
 
       if (averageSlot) {

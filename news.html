@@ -14,7 +14,6 @@
   <meta property="og:image" content="https://mudit-sharma-30.github.io/assets/web/social-preview.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <title>News | Mudit Sharma</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script>
     // Resolve the theme before first paint so the page never flashes unstyled.
     (function () {
@@ -78,18 +77,22 @@
   </header>
 
   <main id="main">
-    <section class="section news-archive" id="top">
+    <section class="page-hero" id="top" aria-label="News introduction">
+      <img class="landscape" src="assets/web/landscape.svg" alt="" width="1500" height="640">
       <div class="shell">
-        <div class="news-page-header">
-          <h1>News</h1>
-          <p>Research, publications, and academic updates.</p>
-        </div>
+        <h1>News</h1>
+        <p>Research, publications, and academic updates.</p>
+      </div>
+    </section>
+
+    <section class="section news-archive" aria-label="All news">
+      <div class="shell">
         <h2 class="news-year">2026</h2>
         <ul class="news-list">
-          <li class="news-entry"><time datetime="2026-12-22">22 Dec 2026</time><p>Our <a href="index.html#publication-comparator">comparator-path dynamic regret paper</a> was accepted as a proceedings paper at AAMAS 2027.</p></li>
-          <li class="news-entry"><time datetime="2026-12-08">8 Dec 2026</time><p>Our <a href="index.html#publication-lipschitz">dueling bandits paper</a> was scheduled for the NeurIPS 2026 poster session in Sydney.</p></li>
-          <li class="news-entry"><time datetime="2026-11-28">28 Nov 2026</time><p>Received an ACM travel grant to attend NeurIPS 2026 in Sydney, Australia.</p></li>
-          <li class="news-entry"><time datetime="2026-09-28">28 Sep 2026</time><p>Our <a href="index.html#publication-lipschitz">Lipschitz dueling bandits paper</a> was accepted as a proceedings paper at NeurIPS 2026.</p></li>
+          <li class="news-entry"><time datetime="2026-12-22">22 Dec 2026</time><span class="news-type" data-type="paper">Paper</span><p>Our <a href="index.html#publication-comparator">comparator-path dynamic regret paper</a> was accepted as a proceedings paper at AAMAS 2027.</p></li>
+          <li class="news-entry"><time datetime="2026-12-08">8 Dec 2026</time><span class="news-type" data-type="conference">Conference</span><p>Our <a href="index.html#publication-lipschitz">dueling bandits paper</a> was scheduled for the NeurIPS 2026 poster session in Sydney.</p></li>
+          <li class="news-entry"><time datetime="2026-11-28">28 Nov 2026</time><span class="news-type" data-type="grant">Grant</span><p>Received an ACM travel grant to attend NeurIPS 2026 in Sydney, Australia.</p></li>
+          <li class="news-entry"><time datetime="2026-09-28">28 Sep 2026</time><span class="news-type" data-type="paper">Paper</span><p>Our <a href="index.html#publication-lipschitz">Lipschitz dueling bandits paper</a> was accepted as a proceedings paper at NeurIPS 2026.</p></li>
         </ul>
       </div>
     </section>
